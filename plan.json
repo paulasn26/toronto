@@ -1,5 +1,5 @@
 {
- "version": "2026-11-27f",
+ "version": "2026-11-27g",
  "days": [
   {
    "id": "d1",
@@ -186,22 +186,8 @@
      "gab": 3
     },
     {
-     "id": "f5",
-     "t": "12:00",
-     "name": "Niagara Parks Power Station",
-     "q": "Niagara Parks Power Station",
-     "note": "~CA$32. Tunnel down to the base of the falls. Great if it rains.",
-     "tags": [],
-     "lat": 43.0752,
-     "lng": -79.0791,
-     "about": "A restored hydroelectric plant turned museum, with a tunnel that ends on a platform at river level.",
-     "fact": "It made power from 1905 to 2006. The tunnel is about 670 m long.",
-     "img": "power",
-     "gab": 3
-    },
-    {
      "id": "f4",
-     "t": "13:30",
+     "t": "12:00",
      "name": "Lunch on Clifton Hill",
      "q": "Clifton Hill Niagara Falls",
      "note": "Las Vegas vibes. Skip the Hard Rock. SkyWheel if the line is short.",
@@ -214,8 +200,22 @@
      "img": "skywheel"
     },
     {
+     "id": "f5",
+     "t": "13:00",
+     "name": "Niagara Parks Power Station",
+     "q": "Niagara Parks Power Station",
+     "note": "~CA$32. Tunnel down to the base of the falls. Great if it rains. Or swap it for the outlet.",
+     "tags": [],
+     "lat": 43.0752,
+     "lng": -79.0791,
+     "about": "A restored hydroelectric plant turned museum, with a tunnel that ends on a platform at river level.",
+     "fact": "It made power from 1905 to 2006. The tunnel is about 670 m long.",
+     "img": "power",
+     "gab": 3
+    },
+    {
      "id": "f10",
-     "t": "13:30",
+     "t": "13:00",
      "name": "Canada One Outlets (optional)",
      "q": "Canada One Outlets, 7500 Lundy's Ln, Niagara Falls",
      "lat": 43.0897,
