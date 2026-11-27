@@ -54,7 +54,7 @@ st(40,300,'Bloor (UP)',O,{dx:6,dy:-6})+
 '</svg>';
 const leg=[[Y,'Line 1 Yonge–University (subway)'],[G,'Line 2 Bloor–Danforth (subway)'],[R,'Streetcars: 510 Spadina, 504 King'],[O,'UP Express (airport train)'],[B,'Island ferry']].map(l=>'<span style="display:inline-flex;align-items:center;gap:6px;margin:4px 12px 0 0;font-size:12.5px"><i style="width:18px;height:5px;border-radius:3px;background:'+l[0]+'"></i>'+l[1]+'</span>').join('');
 const rows=[
-['Union','Line 1 · UP Express · GO · 510 streetcar','Airport train, CN Tower, aquarium, ferry, Niagara GO train','Sat 28, Mon 30, Thu 3, Sun 29, Sat 5'],
+['Union','Line 1 · UP Express · GO · 510 streetcar','Airport train, CN Tower, ferry, Niagara GO train','Sat 28, Sun 29, Mon 30, Thu 3, Sat 5'],
 ['College St (510 stop)','510 Spadina streetcar','Your hostel and Cecil St (2–5 min walk)','Every day downtown'],
 
 ["Osgoode / Queen",'Line 1','Nathan Phillips Square, Cavalcade of Lights','Sat 28'],

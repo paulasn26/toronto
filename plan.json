@@ -1,5 +1,5 @@
 {
- "version": "2026-11-27d",
+ "version": "2026-11-27e",
  "days": [
   {
    "id": "d1",
@@ -242,7 +242,7 @@
    "id": "d3",
    "tab": "Mon 30",
    "date": "Monday, Nov 30",
-   "title": "U of T, the ROM & off to the Hilton",
+   "title": "U of T, ROM, CN Tower & off to the Hilton",
    "region": "to",
    "items": [
     {
@@ -334,10 +334,10 @@
     },
     {
      "id": "c8",
-     "t": "14:00",
+     "t": "13:30",
      "name": "Yorkville",
      "q": "Yorkville Toronto",
-     "note": "Fancy neighbourhood, 5 min from the ROM.",
+     "note": "Fancy neighbourhood, 5 min from the ROM. Optional, keep it short.",
      "tags": [],
      "lat": 43.6708,
      "lng": -79.392,
@@ -346,20 +346,44 @@
     },
     {
      "id": "c9",
-     "t": "15:00",
+     "t": "14:30",
      "name": "Pick up your bag",
      "q": "Samesun Toronto, 278 Augusta Ave",
-     "note": "",
+     "note": "Then the 510 Spadina streetcar to Union.",
      "tags": [],
      "lat": 43.6565,
      "lng": -79.4013
     },
     {
+     "id": "c11",
+     "t": "15:15",
+     "name": "Union: leave your bag",
+     "q": "Union Station Toronto",
+     "lat": 43.6453,
+     "lng": -79.3806,
+     "note": "Luggage storage near Union (Radical Storage or Bounce). The CN Tower doesn't allow big bags.",
+     "tags": []
+    },
+    {
+     "id": "e7",
+     "t": "15:45",
+     "name": "CN Tower at sunset",
+     "q": "CN Tower",
+     "note": "Decide that morning: if the sky looks clear, buy the ticket online. Sunset ~4:40 pm. Plan B: Thursday afternoon.",
+     "tags": [],
+     "lat": 43.6426,
+     "lng": -79.3871,
+     "about": "The symbol of the city, with a glass floor and views over the lake and, on clear days, all the way toward Niagara.",
+     "fact": "At 553 m it was the world's tallest freestanding structure for over 30 years. The 360 restaurant turns a full circle about every 72 minutes.",
+     "img": "cn-tower",
+     "gab": 5
+    },
+    {
      "id": "c10",
-     "t": "16:00",
-     "name": "UP Express → Pearson → Hilton",
+     "t": "17:15",
+     "name": "Bag + UP Express → Pearson → Hilton",
      "q": "Toronto Pearson Airport",
-     "note": "Take the Hilton shuttle from the airport (check the pickup spot).",
+     "note": "UP Express leaves from Union itself (25 min). Then the Hilton shuttle from the airport.",
      "tags": [],
      "nomap": true
     }
@@ -466,7 +490,7 @@
    "id": "d5",
    "tab": "Thu 3",
    "date": "Thursday, Dec 3",
-   "title": "The lake, the islands, sharks & the CN Tower",
+   "title": "The lake, the islands & Eaton Centre",
    "region": "to",
    "items": [
     {
@@ -537,23 +561,9 @@
      "q": "Union Station Toronto",
      "lat": 43.6453,
      "lng": -79.3806,
-     "note": "Free time: peek into Union's Great Hall and walk part of the PATH, the underground city, toward the CN Tower.",
+     "note": "Free time: Union's Great Hall and the PATH underground city. Plan B: if Monday was cloudy, go up the CN Tower now (sunset ~4:40 pm).",
      "tags": [],
      "fact": "The PATH is about 30 km of underground walkways linking downtown buildings, handy on cold days."
-    },
-    {
-     "id": "e7",
-     "t": "15:45",
-     "name": "CN Tower at sunset",
-     "q": "CN Tower",
-     "note": "Buy the ticket online that morning if the sky looks clear. Sunset ~4:40 pm. Glass floor on the main deck.",
-     "tags": [],
-     "lat": 43.6426,
-     "lng": -79.3871,
-     "about": "The symbol of the city, with a glass floor and views over the lake and, on clear days, all the way toward Niagara.",
-     "fact": "At 553 m it was the world's tallest freestanding structure for over 30 years. The 360 restaurant turns a full circle about every 72 minutes.",
-     "img": "cn-tower",
-     "gab": 5
     },
     {
      "id": "e8",
@@ -1002,7 +1012,7 @@
  ],
  "todo": [
   {
-   "t": "CN Tower ticket online on Thursday morning (if clear)",
+   "t": "CN Tower ticket online on Monday morning (if clear; else Thursday)",
    "d": false
   },
   {
