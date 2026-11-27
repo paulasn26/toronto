@@ -1,5 +1,5 @@
 {
- "version": "2026-11-27e",
+ "version": "2026-11-27f",
  "days": [
   {
    "id": "d1",
@@ -75,7 +75,7 @@
      "t": "13:00",
      "name": "Graffiti Alley",
      "q": "Graffiti Alley Toronto",
-     "note": "Murals behind Queen St W, 10 min from Chinatown. Then back to the hostel for a rest.",
+     "note": "Quick stop, ~20 min. Then the 501 Queen streetcar east to the Eaton Centre (~10 min).",
      "tags": [],
      "lat": 43.6481,
      "lng": -79.3978,
@@ -85,9 +85,24 @@
      "credit": "Photo: mark.watmough, Wikimedia Commons, CC BY 2.0"
     },
     {
+     "id": "a11",
+     "t": "13:40",
+     "name": "Black Friday shopping at the Eaton Centre",
+     "q": "CF Toronto Eaton Centre",
+     "lat": 43.6544,
+     "lng": -79.3807,
+     "note": "Black Friday deals often run all weekend. Winners, Saks OFF 5TH (4 floors), Roots, Dollarama. Gab's coupon is only valid from Dec 2.",
+     "tags": [
+      "shopping"
+     ],
+     "img": "eaton",
+     "about": "Toronto's biggest downtown mall, with over 200 stores under a long glass roof.",
+     "fact": "Look up: 'Flight Stop', a flock of 60 Canada geese by artist Michael Snow, hangs from the ceiling."
+    },
+    {
      "id": "a8",
-     "t": "15:00",
-     "name": "Check in & nap",
+     "t": "16:00",
+     "name": "Check in & short rest",
      "q": "Samesun Toronto, 278 Augusta Ave",
      "note": "The overnight flight will catch up with you.",
      "tags": [],
@@ -114,9 +129,9 @@
     {
      "id": "a10",
      "t": "19:30",
-     "name": "Sankofa Square + Eaton Centre",
+     "name": "Sankofa Square + Eaton Centre (round 2)",
      "q": "CF Toronto Eaton Centre",
-     "note": "Giant Christmas tree inside the Eaton. Cheap dinner: Koryo in the food court.",
+     "note": "Right next to the tree. Anything you missed in the afternoon. Cheap dinner: Koryo in the food court.",
      "tags": [
       "xmas",
       "shopping"
@@ -125,7 +140,6 @@
      "lng": -79.3807,
      "about": "Sankofa Square is Toronto's Times Square, full of screens and events. The Eaton Centre next to it is the city's biggest downtown mall.",
      "fact": "Look up inside the Eaton: 'Flight Stop', a flock of 60 Canada geese by artist Michael Snow, hangs from the ceiling. The square was called Yonge-Dundas until 2024.",
-     "img": "eaton",
      "gab": 4
     }
    ],
@@ -198,6 +212,19 @@
      "lng": -79.0752,
      "about": "The 'Street of Fun': arcades, haunted houses, candy shops and the SkyWheel.",
      "img": "skywheel"
+    },
+    {
+     "id": "f10",
+     "t": "13:30",
+     "name": "Canada One Outlets (optional)",
+     "q": "Canada One Outlets, 7500 Lundy's Ln, Niagara Falls",
+     "lat": 43.0897,
+     "lng": -79.1018,
+     "note": "Only if you feel like shopping (or it's pouring). ~10 min by Uber from Clifton Hill. Sun 10 am–6 pm. Back to the falls by ~4:30 for sunset. If you go, skip the Power Station.",
+     "tags": [
+      "shopping"
+     ],
+     "about": "An open-air outlet strip on Lundy's Lane, a short drive from the falls."
     },
     {
      "id": "f9",
