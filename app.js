@@ -113,7 +113,7 @@ function initMap(d){
   const el=document.getElementById('lmap');if(!el||!window.L)return;
   const pts=d.items.map((x,i)=>({x,n:i+1})).filter(o=>o.x.lat!=null&&!o.x.nomap);if(!pts.length)return;
   LM=L.map(el,{zoomControl:true,attributionControl:true,tap:true});
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png',{maxZoom:19,subdomains:'abcd',attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'}).addTo(LM);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(LM);
   const ll=pts.map(o=>[o.x.lat,o.x.lng]);
   L.polyline(ll,{color:'#13294b',weight:3,opacity:.7,dashArray:'2 8',lineCap:'round'}).addTo(LM);
   const seen={};
@@ -123,7 +123,7 @@ function initMap(d){
     if(o.x.t){const s=document.createElement('div');s.textContent=o.x.t;s.style.color='#5d6677';s.style.fontWeight='500';div.appendChild(s)}
     const a=document.createElement('a');a.href='#';a.textContent='See in the list ↓';a.addEventListener('click',ev=>{ev.preventDefault();const li=document.querySelector('.stop[data-id="'+CSS.escape(o.x.id)+'"]');if(li)li.scrollIntoView({behavior:'smooth',block:'center'})});div.appendChild(a);
     m.bindPopup(div)});
-  LM.fitBounds(L.latLngBounds(ll).pad(0.15),{maxZoom:16});
+  const fit=()=>{if(!LM)return;LM.invalidateSize();LM.fitBounds(L.latLngBounds(ll).pad(0.12),{maxZoom:16})};fit();setTimeout(fit,250);setTimeout(fit,800);
 }
 function render(){
   const cur=current(),t=todayISO();
