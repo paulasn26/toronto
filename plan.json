@@ -1,5 +1,5 @@
 {
- "version": "2026-11-27h",
+ "version": "2026-11-27i",
  "days": [
   {
    "id": "d1",
@@ -22,7 +22,7 @@
      "t": "9:00",
      "name": "Samesun: check in & shower",
      "q": "Samesun Toronto, 278 Augusta Ave",
-     "note": "Official check-in is 3 pm: ask for early check-in. If the bed isn't ready, ask to store your bag and use the shower. Free breakfast until 10.",
+     "note": "Early check-in already arranged. Shower, free breakfast until 10, and go.",
      "tags": [],
      "lat": 43.6565,
      "lng": -79.4013
