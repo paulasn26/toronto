@@ -91,7 +91,7 @@ function renderDay(d){
   const w=wxOf(d);
   return '<div class="cover">'+(cov?'<img src="'+safeImg(cov.img)+'" alt="">':'')+'<div class="tx"><div class="date">'+esc(d.date||d.tab)+(d.iso===todayISO()?' · Today':'')+'</div><h2>'+esc(d.title)+'</h2><div class="meta">'+(w?'<span>'+esc(w)+'</span>':'')+'<span>'+done+'/'+tot+' done</span></div><div class="bar"><i style="width:'+(tot?Math.round(done/tot*100):0)+'%"></i></div></div></div>'+
   '<div class="toolbar"><span class="note">'+(WX.updated?'Weather updated '+esc(WX.updated):'')+'</span><button class="edit-t" id="edit" aria-pressed="'+editing+'">'+(editing?'Done editing':'Edit plan')+'</button></div>'+
-  mapSVG(d)+'<div class="mapbar"><a class="btn pri" href="'+esc(gmaps(d.items))+'" target="_blank" rel="noopener">Open today\'s route in Google Maps</a><span class="note">'+mapped.length+' stops on the map · ~'+dist.toFixed(1)+' km as the crow flies</span></div>'+fl+
+  (window.L&&mapped.length?'<div class="lmap" id="lmap" role="region" aria-label="Map of the day"></div><div class="maphint">Drag and pinch to explore. Tap a pin to see the stop.</div>':mapSVG(d))+'<div class="mapbar"><a class="btn pri" href="'+esc(gmaps(d.items))+'" target="_blank" rel="noopener">Open today\'s route in Google Maps</a><span class="note">'+mapped.length+' stops on the map · ~'+dist.toFixed(1)+' km as the crow flies</span></div>'+fl+
   '<ol class="stops'+(editing?' editing':'')+'">'+list+'</ol>'+
   (editing?'<section class="box"><h3>Add a stop to this day</h3><form class="add" id="addf"><input name="name" placeholder="Name (e.g. Tim Hortons)" required><input name="t" placeholder="Time (e.g. 3:00)"><input name="q" placeholder="Address or Maps search"><input name="ll" placeholder="Coordinates, optional (43.65, -79.38)" inputmode="decimal"><input name="note" placeholder="Note"><button class="btn pri" type="submit">Add stop</button></form><p class="note">Without coordinates the stop joins the Google Maps route but not the little map. Long-press a place in Google Maps to copy its coordinates.</p></section>':'')+
   (PREV?'<p style="margin-top:16px"><button class="btn" id="undo">Undo last change</button></p>':'');
@@ -107,11 +107,30 @@ function calc(){const n=v=>parseFloat((v||'').replace(',','.'));const p=n($('#cp
 function asText(){return "Paula's Toronto\n\n"+S.days.map(d=>(d.date||d.tab)+' – '+d.title+'\n'+d.items.map((x,i)=>(i+1)+'. '+(x.t?x.t+' ':'')+x.name).join('\n')+'\nRoute: '+gmaps(d.items)).join('\n\n')}
 function current(){const h=(location.hash||'').slice(1);if(h==='ideas')return 'ideas';const m=h.match(/^day-(\d+)$/);return m&&S.days[+m[1]-1]?S.days[+m[1]-1].id:(S.days.find(d=>d.iso===todayISO())||S.days[0]).id}
 function countdown(){const t=todayISO(),a=S.days[0].iso,b=S.days[S.days.length-1].iso;if(t<a){const n=Math.round((new Date(a)-new Date(t))/864e5);return n===1?'Tomorrow!':n+' days to go'}if(t<=b)return 'Day '+(Math.round((new Date(t)-new Date(a))/864e5)+1)+' of the trip';return 'Trip done'}
+let LM=null;
+function initMap(d){
+  if(LM){LM.remove();LM=null}
+  const el=document.getElementById('lmap');if(!el||!window.L)return;
+  const pts=d.items.map((x,i)=>({x,n:i+1})).filter(o=>o.x.lat!=null&&!o.x.nomap);if(!pts.length)return;
+  LM=L.map(el,{zoomControl:true,attributionControl:true,tap:true});
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png',{maxZoom:19,subdomains:'abcd',attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'}).addTo(LM);
+  const ll=pts.map(o=>[o.x.lat,o.x.lng]);
+  L.polyline(ll,{color:'#13294b',weight:3,opacity:.7,dashArray:'2 8',lineCap:'round'}).addTo(LM);
+  const seen={};
+  pts.forEach(o=>{const k=o.x.lat.toFixed(4)+','+o.x.lng.toFixed(4);seen[k]=(seen[k]||0)+1;const off=(seen[k]-1)*0.00025;
+    const m=L.marker([o.x.lat,o.x.lng+off],{icon:L.divIcon({className:'',html:'<div class="pin'+(o.x.done?' done':'')+'">'+o.n+'</div>',iconSize:[26,26],iconAnchor:[13,13]})}).addTo(LM);
+    const div=document.createElement('div');const b=document.createElement('b');b.textContent=o.n+'. '+o.x.name;div.appendChild(b);
+    if(o.x.t){const s=document.createElement('div');s.textContent=o.x.t;s.style.color='#5d6677';s.style.fontWeight='500';div.appendChild(s)}
+    const a=document.createElement('a');a.href='#';a.textContent='See in the list ↓';a.addEventListener('click',ev=>{ev.preventDefault();const li=document.querySelector('.stop[data-id="'+CSS.escape(o.x.id)+'"]');if(li)li.scrollIntoView({behavior:'smooth',block:'center'})});div.appendChild(a);
+    m.bindPopup(div)});
+  LM.fitBounds(L.latLngBounds(ll).pad(0.15),{maxZoom:16});
+}
 function render(){
   const cur=current(),t=todayISO();
   $('#count').textContent=countdown();
   $('#tabs').innerHTML=S.days.map((d,i)=>'<a href="#day-'+(i+1)+'"'+(cur===d.id?' aria-current="page"':'')+(d.iso===t?' class="today"':'')+'>'+esc(d.tab)+'<small>'+(d.iso===t?'Today':d.items.length+' stops')+'</small></a>').join('')+'<a href="#ideas"'+(cur==='ideas'?' aria-current="page"':'')+'>Ideas<small>& tools</small></a>';
   $('#view').innerHTML=cur==='ideas'?renderIdeas():renderDay(day(cur));
+  if(cur!=='ideas')initMap(day(cur));
   const tb=$('#tabs [aria-current]');if(tb)tb.scrollIntoView({inline:'center',block:'nearest'});
   if(cur==='ideas'){['#cp','#cg','#cr'].forEach(s=>$(s).addEventListener('input',calc));$('#cr').addEventListener('change',()=>{S.rate=$('#cr').value;save()});calc();if(S.saved)$('#savedat').textContent='Last change saved '+new Date(S.saved).toLocaleString()}
 }
