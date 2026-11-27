@@ -117,3 +117,5 @@ form.add input,.calc input,.calc select{min-height:44px;border:1px solid var(--l
 @media(max-width:600px){.tt thead{display:none}.tt tr{display:grid;padding:8px 0;border-bottom:1px solid var(--line)}.tt td{border:0;padding:2px 0}.tt td:nth-child(2),.tt td:nth-child(4){color:var(--mute);font-size:12.5px}}
 
 h4.sub{font-size:15px;font-weight:800;margin:18px 0 8px}
+
+.netmap{overflow:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:8px;max-height:460px}
