@@ -1,0 +1,1035 @@
+{
+ "version": "2026-11-27a",
+ "days": [
+  {
+   "id": "d1",
+   "tab": "Sat 28",
+   "date": "Saturday, Nov 28",
+   "title": "Arrival, Kensington & the big tree lighting",
+   "region": "to",
+   "items": [
+    {
+     "id": "a1",
+     "t": "6:20",
+     "name": "Pearson → UP Express",
+     "q": "Toronto Pearson Airport",
+     "note": "After immigration: UP Express to Union (CA$9.25 tapping a credit card), then the 510 Spadina streetcar.",
+     "tags": [],
+     "nomap": true
+    },
+    {
+     "id": "a2",
+     "t": "9:00",
+     "name": "Drop bags at Samesun",
+     "q": "Samesun Toronto, 278 Augusta Ave",
+     "note": "Free breakfast until 10:00.",
+     "tags": [],
+     "lat": 43.6565,
+     "lng": -79.4013
+    },
+    {
+     "id": "a3",
+     "t": "10:00",
+     "name": "Kensington Market",
+     "q": "Kensington Market, Toronto",
+     "note": "Vintage shops, murals and food from everywhere.",
+     "tags": [],
+     "lat": 43.6547,
+     "lng": -79.4006,
+     "about": "A tiny, colourful maze of narrow streets full of vintage stores, cafés, street art and food stalls from all over the world.",
+     "fact": "It began in the early 1900s as the 'Jewish Market' and has been a National Historic Site of Canada since 2006.",
+     "img": "kensington",
+     "gab": 3
+    },
+    {
+     "id": "a4",
+     "t": "11:00",
+     "name": "Chinatown + Reiwatakiya",
+     "q": "Reiwatakiya 399 Spadina Ave Toronto",
+     "note": "Japanese skincare at great prices (your friend's tip).",
+     "tags": [
+      "shopping"
+     ],
+     "lat": 43.6529,
+     "lng": -79.398,
+     "about": "Toronto's main Chinatown spreads along Spadina Ave around Dundas St, packed with bakeries, dumpling spots and little shops.",
+     "fact": "It's a real neighbourhood, not a theme park, so the fun is wandering in and out of shops.",
+     "img": "chinatown",
+     "gab": 4
+    },
+    {
+     "id": "a5",
+     "t": "12:00",
+     "name": "Lunch at Alfie's Sandwiches",
+     "q": "Alfie's Sandwiches 36 Baldwin St Toronto",
+     "note": "One sandwich feeds two. Plan B: The Cottage Cheese (butter chicken).",
+     "tags": [
+      "food"
+     ],
+     "lat": 43.656,
+     "lng": -79.3935,
+     "gab": 5
+    },
+    {
+     "id": "a6",
+     "t": "13:00",
+     "name": "AGO – Art Gallery of Ontario",
+     "q": "Art Gallery of Ontario",
+     "note": "CityPASS attraction #1. Allow about 1.5 h.",
+     "tags": [
+      "citypass"
+     ],
+     "lat": 43.6536,
+     "lng": -79.3925,
+     "about": "One of North America's big art museums, with a huge Canadian collection, including the Group of Seven landscapes.",
+     "fact": "Its 2008 makeover was designed by Frank Gehry, who grew up a few blocks away. Look for the twisting wooden staircase."
+    },
+    {
+     "id": "a7",
+     "t": "14:30",
+     "name": "Graffiti Alley",
+     "q": "Graffiti Alley Toronto",
+     "note": "Optional, if you still have energy.",
+     "tags": [],
+     "lat": 43.6481,
+     "lng": -79.3978,
+     "about": "Rush Lane, an alley behind Queen St W covered wall to wall in murals that change all the time.",
+     "fact": "TV host Rick Mercer filmed his famous rants walking down this alley.",
+     "img": "graffiti",
+     "credit": "Photo: mark.watmough, Wikimedia Commons, CC BY 2.0"
+    },
+    {
+     "id": "a8",
+     "t": "15:00",
+     "name": "Check in & nap",
+     "q": "Samesun Toronto, 278 Augusta Ave",
+     "note": "The overnight flight will catch up with you.",
+     "tags": [],
+     "lat": 43.6565,
+     "lng": -79.4013
+    },
+    {
+     "id": "a9",
+     "t": "17:30",
+     "name": "Cavalcade of Lights",
+     "q": "Nathan Phillips Square Toronto",
+     "note": "Free opening night, 5–10 pm. The official tree lights up around 6:45 pm. Skate with the TORONTO sign behind you (skate rental on site).",
+     "tags": [
+      "xmas",
+      "skate"
+     ],
+     "lat": 43.6525,
+     "lng": -79.3835,
+     "about": "The square in front of City Hall is Toronto's living room: the 3D TORONTO sign, a reflecting pool that becomes a skating rink in winter, and the city's official Christmas tree.",
+     "fact": "The TORONTO sign went up in 2015 for the Pan Am Games. The curved City Hall towers (1965) look like two hands around the council chamber.",
+     "img": "letreiro",
+     "credit": "Photo: Getfitvi, Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+     "id": "a10",
+     "t": "19:30",
+     "name": "Sankofa Square + Eaton Centre",
+     "q": "CF Toronto Eaton Centre",
+     "note": "Giant Christmas tree inside the Eaton. Cheap dinner: Koryo in the food court.",
+     "tags": [
+      "xmas",
+      "shopping"
+     ],
+     "lat": 43.6544,
+     "lng": -79.3807,
+     "about": "Sankofa Square is Toronto's Times Square, full of screens and events. The Eaton Centre next to it is the city's biggest downtown mall.",
+     "fact": "Look up inside the Eaton: 'Flight Stop', a flock of 60 Canada geese by artist Michael Snow, hangs from the ceiling. The square was called Yonge-Dundas until 2024.",
+     "img": "eaton",
+     "gab": 4
+    }
+   ],
+   "iso": "2026-11-28"
+  },
+  {
+   "id": "d2",
+   "tab": "Sun 29",
+   "date": "Sunday, Nov 29",
+   "title": "Niagara Falls day trip",
+   "region": "ni",
+   "items": [
+    {
+     "id": "f1",
+     "t": "8:20",
+     "name": "GO train from Union",
+     "q": "Union Station Toronto",
+     "note": "Leave the hostel ~7:30 (510 streetcar). Weekend GO+WEGO combo from CA$22. Check times in the GO app: Union Station GO → Niagara Falls GO.",
+     "tags": [],
+     "nomap": true
+    },
+    {
+     "id": "f2",
+     "t": "10:20",
+     "name": "Niagara Falls GO",
+     "q": "Niagara Falls GO Station",
+     "note": "WEGO Green Line to Table Rock (included in the combo).",
+     "tags": [],
+     "lat": 43.1086,
+     "lng": -79.0636
+    },
+    {
+     "id": "f3",
+     "t": "10:45",
+     "name": "Horseshoe Falls – Table Rock",
+     "q": "Table Rock Centre Niagara Falls",
+     "note": "Right at the edge of the falls. Wear a waterproof jacket.",
+     "tags": [],
+     "lat": 43.0794,
+     "lng": -79.0786,
+     "about": "The Canadian Horseshoe Falls, the biggest of the three falls, seen from the railing where the water drops.",
+     "fact": "In 1901, 63-year-old teacher Annie Edson Taylor was the first person to go over the falls in a barrel, and she survived.",
+     "img": "cataratas",
+     "gab": 3
+    },
+    {
+     "id": "f5",
+     "t": "12:00",
+     "name": "Niagara Parks Power Station",
+     "q": "Niagara Parks Power Station",
+     "note": "~CA$32. Tunnel down to the base of the falls. Great if it rains.",
+     "tags": [],
+     "lat": 43.0752,
+     "lng": -79.0791,
+     "about": "A restored hydroelectric plant turned museum, with a tunnel that ends on a platform at river level.",
+     "fact": "It made power from 1905 to 2006. The tunnel is about 670 m long.",
+     "img": "power",
+     "gab": 3
+    },
+    {
+     "id": "f4",
+     "t": "13:30",
+     "name": "Lunch on Clifton Hill",
+     "q": "Clifton Hill Niagara Falls",
+     "note": "Las Vegas vibes. Skip the Hard Rock. SkyWheel if the line is short.",
+     "tags": [
+      "food"
+     ],
+     "lat": 43.0911,
+     "lng": -79.0752,
+     "about": "The 'Street of Fun': arcades, haunted houses, candy shops and the SkyWheel.",
+     "img": "skywheel"
+    },
+    {
+     "id": "f9",
+     "t": "15:30",
+     "name": "Walk the Niagara Parkway",
+     "q": "Niagara Parkway Niagara Falls",
+     "note": "Back toward the falls for the sunset (~4:45 pm) and the view of the American Falls.",
+     "tags": [],
+     "lat": 43.0835,
+     "lng": -79.0745,
+     "about": "The riverside promenade facing the American Falls and the Rainbow Bridge."
+    },
+    {
+     "id": "f6",
+     "t": "17:00",
+     "name": "Winter Festival of Lights",
+     "q": "Queen Victoria Park Niagara Falls",
+     "note": "Free, every night. The falls light up in colours at 6, 7 and 8 pm.",
+     "tags": [
+      "xmas"
+     ],
+     "lat": 43.0862,
+     "lng": -79.077,
+     "about": "Millions of lights and dozens of displays along the parkway and Queen Victoria Park.",
+     "fact": "2026 is its 44th season, and it's Canada's largest outdoor light festival. The fireworks are only on Fridays and Saturdays.",
+     "img": "festival"
+    },
+    {
+     "id": "f8",
+     "t": "~20:20",
+     "name": "Train back",
+     "q": "Niagara Falls GO Station",
+     "note": "Last weekend train is around 8:20 pm, arriving at Union ~10:40 pm. Confirm in the GO app and take WEGO/Uber to the station by 7:50.",
+     "tags": [],
+     "lat": 43.1086,
+     "lng": -79.0636
+    }
+   ],
+   "iso": "2026-11-29"
+  },
+  {
+   "id": "d3",
+   "tab": "Mon 30",
+   "date": "Monday, Nov 30",
+   "title": "U of T, the ROM & off to the Hilton",
+   "region": "to",
+   "items": [
+    {
+     "id": "c1",
+     "t": "9:00",
+     "name": "Queen's Park",
+     "q": "Ontario Legislative Building",
+     "note": "Leave your bag at the hostel first.",
+     "tags": [],
+     "lat": 43.6623,
+     "lng": -79.3916,
+     "about": "The pink stone building in the middle of the park is Ontario's parliament, with free guided tours.",
+     "fact": "Opened in 1893, built from pinkish sandstone.",
+     "img": "queens-park",
+     "gab": 5
+    },
+    {
+     "id": "c2",
+     "t": "9:30",
+     "name": "Knox College",
+     "q": "Knox College Toronto",
+     "note": "Start of your friend's 'Hogwarts' walk.",
+     "tags": [],
+     "lat": 43.6613,
+     "lng": -79.3977,
+     "about": "A Gothic stone college with a cloistered courtyard.",
+     "fact": "It's often used as a filming location for movies and TV."
+    },
+    {
+     "id": "c3",
+     "t": "9:50",
+     "name": "University College",
+     "q": "University College Toronto",
+     "note": "Pass Convocation Hall and Soldiers' Tower.",
+     "tags": [],
+     "lat": 43.6629,
+     "lng": -79.3957,
+     "about": "The university's oldest college building, a Romanesque stone landmark on King's College Circle.",
+     "fact": "U of T was founded in 1827 as King's College. Soldiers' Tower has a carillon of bells.",
+     "img": "uoft",
+     "gab": 5
+    },
+    {
+     "id": "c4",
+     "t": "10:20",
+     "name": "Hart House",
+     "q": "Hart House Toronto",
+     "note": "Walk under the arch.",
+     "tags": [],
+     "lat": 43.6638,
+     "lng": -79.3946,
+     "about": "A student centre that looks like an Oxford college.",
+     "fact": "Its Great Hall is the classic 'Hogwarts dining hall' comparison."
+    },
+    {
+     "id": "c5",
+     "t": "10:45",
+     "name": "Trinity College",
+     "q": "Trinity College Toronto",
+     "note": "",
+     "tags": [],
+     "lat": 43.6654,
+     "lng": -79.3953
+    },
+    {
+     "id": "c6",
+     "t": "11:10",
+     "name": "Philosopher's Walk",
+     "q": "Philosopher's Walk Toronto",
+     "note": "",
+     "tags": [],
+     "lat": 43.6675,
+     "lng": -79.3949,
+     "fact": "The path follows Taddle Creek, which now runs buried underground."
+    },
+    {
+     "id": "c7",
+     "t": "11:30",
+     "name": "ROM – Royal Ontario Museum",
+     "q": "Royal Ontario Museum",
+     "note": "CityPASS. Greece, China and dinosaurs. Try the butter tart in the café.",
+     "tags": [
+      "citypass"
+     ],
+     "lat": 43.6677,
+     "lng": -79.3948,
+     "about": "Canada's biggest museum of world culture and natural history, with dinosaurs, mummies and the Crystal.",
+     "fact": "The jagged glass 'Crystal' entrance by Daniel Libeskind opened in 2007.",
+     "img": "rom",
+     "gab": 4
+    },
+    {
+     "id": "c8",
+     "t": "14:00",
+     "name": "Yorkville",
+     "q": "Yorkville Toronto",
+     "note": "Fancy neighbourhood, 5 min from the ROM.",
+     "tags": [],
+     "lat": 43.6708,
+     "lng": -79.392,
+     "about": "Toronto's luxury shopping area, with designer stores, cafés and pretty Victorian houses.",
+     "fact": "In the 1960s it was the city's hippie and folk-music hub, where Joni Mitchell and Neil Young played the coffee houses."
+    },
+    {
+     "id": "c9",
+     "t": "15:00",
+     "name": "Pick up your bag",
+     "q": "Samesun Toronto, 278 Augusta Ave",
+     "note": "",
+     "tags": [],
+     "lat": 43.6565,
+     "lng": -79.4013
+    },
+    {
+     "id": "c10",
+     "t": "16:00",
+     "name": "UP Express → Pearson → Hilton",
+     "q": "Toronto Pearson Airport",
+     "note": "Take the Hilton shuttle from the airport (check the pickup spot).",
+     "tags": [],
+     "nomap": true
+    }
+   ],
+   "iso": "2026-11-30"
+  },
+  {
+   "id": "d4",
+   "tab": "Tue 1",
+   "date": "Tuesday, Dec 1",
+   "title": "Work day + team dinner",
+   "region": "to",
+   "items": [
+    {
+     "id": "w1",
+     "t": "Morning",
+     "name": "Hilton (your hotel)",
+     "q": "Hilton Toronto Airport Hotel & Suites",
+     "note": "Check which Hilton you booked. It's ~10 min by Uber to the office.",
+     "tags": [],
+     "lat": 43.6929,
+     "lng": -79.6157
+    },
+    {
+     "id": "w2",
+     "t": "11:00–7:00",
+     "name": "CW Home Office Team in Office",
+     "q": "91 Skyway Ave, Toronto, ON",
+     "note": "In person at 91 Skyway Ave (Etobicoke, near Dixon Rd & Hwy 27).",
+     "tags": [
+      "work"
+     ],
+     "lat": 43.6918,
+     "lng": -79.5875
+    },
+    {
+     "id": "w3",
+     "t": "8:00–10:30",
+     "name": "Code Wiz Team Dinner",
+     "q": "Code Wiz Team Dinner",
+     "note": "Location not on the invite yet. Add it here when you know it.",
+     "tags": [
+      "work",
+      "food"
+     ],
+     "nomap": true
+    },
+    {
+     "id": "w4",
+     "t": "Night",
+     "name": "Back to the Hilton",
+     "q": "Hilton Toronto Airport Hotel & Suites",
+     "note": "",
+     "tags": [],
+     "lat": 43.6929,
+     "lng": -79.6157
+    }
+   ],
+   "iso": "2026-12-01"
+  },
+  {
+   "id": "d4b",
+   "tab": "Wed 2",
+   "date": "Wednesday, Dec 2",
+   "title": "Code Wiz Annual Meeting",
+   "region": "to",
+   "items": [
+    {
+     "id": "x1",
+     "t": "Morning",
+     "name": "Hilton (your hotel)",
+     "q": "Hilton Toronto Airport Hotel & Suites",
+     "note": "",
+     "tags": [],
+     "lat": 43.6929,
+     "lng": -79.6157
+    },
+    {
+     "id": "x2",
+     "t": "11:00–7:00",
+     "name": "Code Wiz Annual Meeting (in person)",
+     "q": "91 Skyway Ave, Toronto, ON",
+     "note": "Save the date: all-day, in person.",
+     "tags": [
+      "work"
+     ],
+     "lat": 43.6918,
+     "lng": -79.5875
+    },
+    {
+     "id": "x3",
+     "t": "Evening",
+     "name": "Back to the Hilton",
+     "q": "Hilton Toronto Airport Hotel & Suites",
+     "note": "Pack tonight: tomorrow you move downtown.",
+     "tags": [],
+     "lat": 43.6929,
+     "lng": -79.6157
+    }
+   ],
+   "iso": "2026-12-02"
+  },
+  {
+   "id": "d5",
+   "tab": "Thu 3",
+   "date": "Thursday, Dec 3",
+   "title": "The lake, the islands, sharks & the CN Tower",
+   "region": "to",
+   "items": [
+    {
+     "id": "e1",
+     "t": "10:30",
+     "name": "Union Station",
+     "q": "Union Station Toronto",
+     "note": "UP Express from the airport. Leave bags at a luggage storage.",
+     "tags": [],
+     "lat": 43.6453,
+     "lng": -79.3806,
+     "about": "Toronto's grand train station, where the subway, GO trains, VIA Rail and the UP Express all meet.",
+     "fact": "Opened in 1927. Its Great Hall has a 27-metre-high ceiling."
+    },
+    {
+     "id": "e2",
+     "t": "11:00",
+     "name": "Ferry – Jack Layton Terminal",
+     "q": "Jack Layton Ferry Terminal",
+     "note": "In winter it only goes to Ward's Island (~CA$9.57 return).",
+     "tags": [],
+     "lat": 43.6403,
+     "lng": -79.3755
+    },
+    {
+     "id": "e3",
+     "t": "11:20",
+     "name": "Ward's Island (skyline view)",
+     "q": "Ward's Island Toronto",
+     "note": "The classic skyline view. Colder than the city.",
+     "tags": [],
+     "lat": 43.6304,
+     "lng": -79.353,
+     "about": "A car-free island with little cottages, a boardwalk and the postcard view of the skyline.",
+     "fact": "The islands were a peninsula until storms in the 1850s broke the land bridge."
+    },
+    {
+     "id": "e4",
+     "t": "12:30",
+     "name": "Harbourfront + Natrel Rink",
+     "q": "Natrel Rink Harbourfront Centre",
+     "note": "Walk the Martin Goodman Trail. Skate by the lake if the rink is open.",
+     "tags": [
+      "skate"
+     ],
+     "lat": 43.6387,
+     "lng": -79.3817,
+     "about": "The lakeside promenade with art spaces and a seasonal outdoor rink right on the water."
+    },
+    {
+     "id": "e5",
+     "t": "13:30",
+     "name": "Lunch at Pai",
+     "q": "Pai Northern Thai Kitchen 18 Duncan St",
+     "note": "Pad thai (your friend loved it). Or something quick.",
+     "tags": [
+      "food"
+     ],
+     "lat": 43.6478,
+     "lng": -79.3884,
+     "fact": "Named after the town in northern Thailand where the owners met. It's in the Michelin Guide.",
+     "gab": 5
+    },
+    {
+     "id": "e6",
+     "t": "14:30",
+     "name": "Ripley's Aquarium",
+     "q": "Ripley's Aquarium of Canada",
+     "note": "CityPASS. About 1 hour.",
+     "tags": [
+      "citypass"
+     ],
+     "lat": 43.6424,
+     "lng": -79.386,
+     "about": "Canada's biggest indoor aquarium, with about 20,000 animals, jellyfish rooms and a shark tunnel.",
+     "fact": "The Dangerous Lagoon has North America's longest underwater moving walkway, with sharks swimming over your head.",
+     "img": "ripleys",
+     "gab": 3
+    },
+    {
+     "id": "e7",
+     "t": "15:45",
+     "name": "CN Tower at sunset",
+     "q": "CN Tower",
+     "note": "CityPASS. Sunset around 4:40 pm. Book your time slot in the CityPASS app.",
+     "tags": [
+      "citypass"
+     ],
+     "lat": 43.6426,
+     "lng": -79.3871,
+     "about": "The symbol of the city, with a glass floor and views over the lake and, on clear days, all the way toward Niagara.",
+     "fact": "At 553 m it was the world's tallest freestanding structure for over 30 years. The 360 restaurant turns a full circle about every 72 minutes.",
+     "img": "cn-tower",
+     "gab": 5
+    },
+    {
+     "id": "e8",
+     "t": "17:30",
+     "name": "Eaton Centre shopping",
+     "q": "CF Toronto Eaton Centre",
+     "note": "Winners, Dollarama and Victoria's Secret (coupon RCC1251014FUEUVC5HL: CA$25 off CA$75+, Dec 2–11).",
+     "tags": [
+      "shopping",
+      "xmas"
+     ],
+     "lat": 43.6544,
+     "lng": -79.3807
+    },
+    {
+     "id": "e9",
+     "t": "20:00",
+     "name": "37 Cecil St",
+     "q": "37 Cecil St Toronto",
+     "note": "Pick up your bags first.",
+     "tags": [],
+     "lat": 43.6573,
+     "lng": -79.3966
+    }
+   ],
+   "iso": "2026-12-03"
+  },
+  {
+   "id": "d6",
+   "tab": "Fri 4",
+   "date": "Friday, Dec 4",
+   "title": "Casa Loma, TCC day & celebration",
+   "region": "to",
+   "items": [
+    {
+     "id": "b1",
+     "t": "8:30",
+     "name": "Café Belém",
+     "q": "Cafe Belem 546 College St Toronto",
+     "note": "Pastel de nata (your boss's tip), 5 min from Cecil.",
+     "tags": [
+      "food"
+     ],
+     "lat": 43.6555,
+     "lng": -79.4122
+    },
+    {
+     "id": "b2",
+     "t": "9:30",
+     "name": "Casa Loma (Christmas at the Castle)",
+     "q": "Casa Loma Toronto",
+     "note": "CityPASS. Today is the first day of the Christmas decor. Ask if the CityPASS covers the Christmas version or needs an upgrade.",
+     "tags": [
+      "citypass",
+      "xmas"
+     ],
+     "lat": 43.678,
+     "lng": -79.4094,
+     "about": "A real Gothic Revival castle on a hill, with grand halls, a library, a conservatory, towers you can climb and a tunnel to the stables.",
+     "fact": "Sir Henry Pellatt built it in 1911–1914 for about CA$3.5 million, making it North America's largest private home. He went broke and lost it in 1923.",
+     "img": "casa-loma",
+     "gab": 5
+    },
+    {
+     "id": "b3",
+     "t": "11:15",
+     "name": "Baldwin Steps",
+     "q": "Baldwin Steps Toronto",
+     "note": "City view, then head home.",
+     "tags": [],
+     "lat": 43.6775,
+     "lng": -79.4078,
+     "about": "The 110 steps next to Casa Loma, with a view all the way down to the CN Tower.",
+     "fact": "They date from 1913, the same years as the castle.",
+     "img": "baldwin",
+     "gab": 4
+    },
+    {
+     "id": "t1",
+     "t": "12:00",
+     "name": "Lunch & prep at Cecil St",
+     "q": "37 Cecil St Toronto",
+     "note": "Quiet time. Test the Wi-Fi and keep phone hotspot ready.",
+     "tags": [],
+     "lat": 43.6573,
+     "lng": -79.3966
+    },
+    {
+     "id": "t2",
+     "t": "Afternoon",
+     "name": "TCC presentation",
+     "q": "37 Cecil St Toronto",
+     "note": "Toronto is 2 h behind Brasília (4 pm in Brazil = 2 pm here). Good luck!",
+     "tags": [
+      "work"
+     ],
+     "lat": 43.6573,
+     "lng": -79.3966
+    },
+    {
+     "id": "b4",
+     "t": "17:30",
+     "name": "Vaughan Mills (optional)",
+     "q": "Vaughan Mills",
+     "note": "Only if you have energy: Line 1 to Vaughan Metropolitan Centre + bus 20, ~1h20. Open until 9 pm. Tommy: extra 15% with your email.",
+     "tags": [
+      "shopping"
+     ],
+     "lat": 43.8253,
+     "lng": -79.5389,
+     "about": "A huge indoor outlet mall north of the city.",
+     "fact": "Your friend's best find here was Tommy Hilfiger at up to 85% off.",
+     "img": "vaughan",
+     "gab": 5,
+     "credit": "Photo: Glenn Samonte, Wikimedia Commons, CC BY 4.0"
+    },
+    {
+     "id": "b5",
+     "t": "19:30",
+     "name": "Celebrate: Bar Raval or Bar Pompette",
+     "q": "Bar Raval 505 College St",
+     "note": "Tapas at Raval (Michelin Bib Gourmand) or a cocktail at Pompette (walk-in). Or skate at Nathan Phillips.",
+     "tags": [
+      "food"
+     ],
+     "lat": 43.6557,
+     "lng": -79.4108
+    }
+   ],
+   "iso": "2026-12-04"
+  },
+  {
+   "id": "d7",
+   "tab": "Sat 5",
+   "date": "Saturday, Dec 5",
+   "title": "Market, Distillery, Polson Pier → flight home",
+   "region": "to",
+   "items": [
+    {
+     "id": "g1",
+     "t": "8:00",
+     "name": "Check out of Cecil St",
+     "q": "37 Cecil St Toronto",
+     "note": "Store bags near Union.",
+     "tags": [],
+     "lat": 43.6573,
+     "lng": -79.3966
+    },
+    {
+     "id": "g2",
+     "t": "8:30",
+     "name": "St. Lawrence Market",
+     "q": "St. Lawrence Market",
+     "note": "Peameal bacon sandwich, Winter Market, maple syrup (checked bag!).",
+     "tags": [
+      "food",
+      "xmas"
+     ],
+     "lat": 43.6487,
+     "lng": -79.3715,
+     "about": "A huge indoor food market with butchers, bakeries, cheese and maple everything, plus a Saturday farmers' market.",
+     "fact": "There's been a market here since 1803. National Geographic once named it the world's best food market.",
+     "img": "stlawrence",
+     "gab": 5
+    },
+    {
+     "id": "g3",
+     "t": "10:00",
+     "name": "Free walking tour",
+     "q": "Berczy Park Toronto",
+     "note": "Optional, ~3 h, tip CA$10–20. Toonie Tours starts at Berczy Park. Book ahead.",
+     "tags": [],
+     "lat": 43.6481,
+     "lng": -79.3751,
+     "about": "A pay-what-you-want tour through Old Town, the Financial District, Old City Hall and the PATH underground city.",
+     "fact": "Berczy Park's fountain has 27 dog statues all staring at a golden bone, plus one cat ignoring them."
+    },
+    {
+     "id": "g4",
+     "t": "13:00",
+     "name": "St. James Cathedral",
+     "q": "St. James Cathedral Toronto",
+     "note": "",
+     "tags": [],
+     "lat": 43.6505,
+     "lng": -79.3731,
+     "fact": "The congregation dates from 1797. The current church (1853) has the tallest spire in Canada.",
+     "img": "stjames"
+    },
+    {
+     "id": "g5",
+     "t": "13:30",
+     "name": "Distillery Winter Village",
+     "q": "Distillery Historic District",
+     "note": "Free during the day. Try the poutine!",
+     "tags": [
+      "xmas",
+      "food"
+     ],
+     "lat": 43.6503,
+     "lng": -79.3596,
+     "about": "Cobblestone lanes and red-brick warehouses turned into a European-style Christmas market with a giant tree.",
+     "fact": "Gooderham & Worts was once the world's largest distillery. It's North America's best-preserved collection of Victorian industrial buildings.",
+     "img": "distillery",
+     "gab": 5
+    },
+    {
+     "id": "g6",
+     "t": "15:00",
+     "name": "Biidaasige Park",
+     "q": "Biidaasige Park Toronto",
+     "note": "New park at the mouth of the Don River.",
+     "tags": [],
+     "lat": 43.642,
+     "lng": -79.354,
+     "about": "Toronto's newest big park, on a brand-new island made by rerouting the Don River, with lookouts over the skyline.",
+     "fact": "Biidaasige means 'sunlight shining toward us' in Anishinaabemowin. It opened in 2025."
+    },
+    {
+     "id": "g7",
+     "t": "16:00",
+     "name": "Polson Pier – skyline",
+     "q": "Polson Pier Toronto",
+     "note": "Your boss's 'Skyline Viewpoint'. Sunset around 4:40 pm.",
+     "tags": [],
+     "lat": 43.6394,
+     "lng": -79.3561,
+     "about": "A quiet pier in the Port Lands with a wide, open view of the whole skyline across the water."
+    },
+    {
+     "id": "g8",
+     "t": "17:00",
+     "name": "Union (grab bags)",
+     "q": "Union Station Toronto",
+     "note": "Uber or the 504 streetcar.",
+     "tags": [],
+     "lat": 43.6453,
+     "lng": -79.3806
+    },
+    {
+     "id": "g9",
+     "t": "18:00",
+     "name": "UP Express → Pearson",
+     "q": "Toronto Pearson Airport",
+     "note": "Flight at 10:30 pm. Be there 3 h early.",
+     "tags": [],
+     "nomap": true
+    }
+   ],
+   "iso": "2026-12-05"
+  }
+ ],
+ "ideas": [
+  {
+   "id": "i1",
+   "t": "",
+   "name": "Hockey Hall of Fame",
+   "q": "Hockey Hall of Fame",
+   "note": "Very Canadian, paid. Near Union.",
+   "tags": [],
+   "lat": 43.6473,
+   "lng": -79.3772,
+   "fact": "It's in an 1885 bank building, and the real Stanley Cup lives here when it isn't travelling."
+  },
+  {
+   "id": "i2",
+   "t": "",
+   "name": "Raptors or Maple Leafs game",
+   "q": "Scotiabank Arena",
+   "note": "A very Toronto experience, but pricey.",
+   "tags": [],
+   "lat": 43.6435,
+   "lng": -79.3791
+  },
+  {
+   "id": "i3",
+   "t": "",
+   "name": "Bar Pompette (drinks)",
+   "q": "Bar Pompette 607 College St",
+   "note": "One of North America's 50 best bars. Walk-in only, opens 6 pm.",
+   "tags": [
+    "food"
+   ],
+   "lat": 43.655,
+   "lng": -79.4136
+  },
+  {
+   "id": "i4",
+   "t": "",
+   "name": "Bar Raval",
+   "q": "Bar Raval 505 College St",
+   "note": "Spanish tapas, Michelin Bib Gourmand.",
+   "tags": [
+    "food"
+   ],
+   "lat": 43.6557,
+   "lng": -79.4108
+  },
+  {
+   "id": "i5",
+   "t": "",
+   "name": "Agenda café",
+   "q": "Agenda Cafe 622 College St",
+   "note": "Cosy café (your boss's tip).",
+   "tags": [
+    "food"
+   ],
+   "lat": 43.6552,
+   "lng": -79.4138
+  },
+  {
+   "id": "i6",
+   "t": "",
+   "name": "Quetzal",
+   "q": "Quetzal 419 College St",
+   "note": "Michelin-starred Mexican, CA$100+ per person.",
+   "tags": [
+    "food"
+   ],
+   "lat": 43.6573,
+   "lng": -79.4061
+  },
+  {
+   "id": "i7",
+   "t": "",
+   "name": "Conejo Negro",
+   "q": "Conejo Negro 838 College St",
+   "note": "Latin American (your boss's tip).",
+   "tags": [
+    "food"
+   ],
+   "lat": 43.654,
+   "lng": -79.4205
+  },
+  {
+   "id": "i8",
+   "t": "",
+   "name": "The Cottage Cheese",
+   "q": "The Cottage Cheese 64 Oxford St Toronto",
+   "note": "Butter chicken, a 10/10 from your friend.",
+   "tags": [
+    "food"
+   ],
+   "lat": 43.6564,
+   "lng": -79.4022,
+   "img": "cottage",
+   "gab": 5
+  },
+  {
+   "id": "i9",
+   "t": "",
+   "name": "Value Village Boutique",
+   "q": "Value Village Boutique 639 Queen St W",
+   "note": "Big thrift store next to Graffiti Alley.",
+   "tags": [
+    "shopping"
+   ],
+   "lat": 43.6466,
+   "lng": -79.4018
+  },
+  {
+   "id": "i10",
+   "t": "",
+   "name": "BMV Books",
+   "q": "BMV Books 10 Edward St",
+   "note": "Cheap books near the Eaton.",
+   "tags": [
+    "shopping"
+   ],
+   "lat": 43.6561,
+   "lng": -79.383
+  },
+  {
+   "id": "i11",
+   "t": "",
+   "name": "IKEA Downtown (candles)",
+   "q": "IKEA Toronto Downtown 382 Yonge St",
+   "note": "Candles for CA$1–4.",
+   "tags": [
+    "shopping"
+   ],
+   "lat": 43.6585,
+   "lng": -79.3818,
+   "img": "ikea",
+   "gab": 5
+  },
+  {
+   "id": "i12",
+   "t": "",
+   "name": "Toronto Reference Library",
+   "q": "Toronto Reference Library",
+   "note": "Beautiful, good for a rest.",
+   "tags": [],
+   "lat": 43.6719,
+   "lng": -79.3868,
+   "fact": "There's a Sherlock Holmes room on the 5th floor.",
+   "img": "reference",
+   "gab": 4
+  },
+  {
+   "id": "i13",
+   "t": "",
+   "name": "Toronto Zoo",
+   "q": "Toronto Zoo",
+   "note": "Far (1 h+ each way), closes ~4:30 pm in winter.",
+   "tags": [],
+   "lat": 43.8177,
+   "lng": -79.1859
+  },
+  {
+   "id": "i14",
+   "t": "",
+   "name": "Niagara-on-the-Lake",
+   "q": "Niagara-on-the-Lake",
+   "note": "Cute little town. In winter, Uber only.",
+   "tags": [],
+   "lat": 43.255,
+   "lng": -79.0717,
+   "fact": "It was the first capital of Upper Canada, in 1792."
+  }
+ ],
+ "todo": [
+  {
+   "t": "Buy the CityPASS (valid 9 days from first use)",
+   "d": false
+  },
+  {
+   "t": "GO+WEGO combo for Sunday (weekend)",
+   "d": false
+  },
+  {
+   "t": "Check Sunday's train times in the GO app",
+   "d": false
+  },
+  {
+   "t": "Book Saturday's free walking tour (if going)",
+   "d": false
+  },
+  {
+   "t": "Tap-to-pay credit card (TTC + UP Express)",
+   "d": false
+  },
+  {
+   "t": "Save the Victoria's Secret coupon",
+   "d": false
+  },
+  {
+   "t": "Hat, gloves, waterproof jacket, power bank",
+   "d": false
+  },
+  {
+   "t": "Maple syrup goes in the checked bag",
+   "d": false
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "updated": "Nov 27",
+ "note": "Forecast for Toronto (Niagara on Nov 29). Updated daily by Claude during the trip.",
+ "days": {
+  "d1": "Cloudy · 4–8°C · 15% rain",
+  "d2": "Rain · 5–10°C · 55% rain",
+  "d3": "Partly cloudy · 3–7°C · 20% rain",
+  "d4": "Cloudy · 2–6°C · 10% rain",
+  "d4b": "Cloudy · 3–8°C · 10% rain",
+  "d5": "Cloudy · 5–12°C · 15% rain",
+  "d6": "Rain · 5–10°C · 75% rain",
+  "d7": "Forecast not out yet"
+ }
+}
