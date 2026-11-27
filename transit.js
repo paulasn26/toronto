@@ -89,5 +89,5 @@ return '<div class="cover" style="min-height:120px"><div class="tx"><div class="
 '<a class="btn sm" href="https://www.gotransit.com/" target="_blank" rel="noopener">GO Transit</a>'+
 '<a class="btn sm" href="https://www.toronto.ca/ferry" target="_blank" rel="noopener">Island ferry</a>'+
 '<a class="btn sm" href="https://www.niagaraparks.com/wego" target="_blank" rel="noopener">WEGO Niagara</a></div>'+
-'<p class="note" style="margin-top:10px">For live arrivals, Google Maps works well in Toronto. The GO Transit app shows train times and lets you buy tickets.</p></section>';
+'<p class="note" style="margin-top:10px">For live arrivals, Google Maps works well in Toronto. GO Transit has no official app: check train times and buy tickets on gotransit.com in Safari.</p></section>';
 })();

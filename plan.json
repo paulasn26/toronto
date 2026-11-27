@@ -1,5 +1,5 @@
 {
- "version": "2026-11-27b",
+ "version": "2026-11-27c",
  "days": [
   {
    "id": "d1",
@@ -157,7 +157,7 @@
      "t": "8:20",
      "name": "GO train from Union",
      "q": "Union Station Toronto",
-     "note": "Sunday subway and streetcars start ~8 am, so walk to Union (~35 min) or take an Uber (~10 min), leaving ~7:30. Weekend GO+WEGO combo from CA$22. Search in the GO app: Union Station GO → Niagara Falls GO.",
+     "note": "Sunday subway and streetcars start ~8 am, so walk to Union (~35 min) or take an Uber (~10 min), leaving ~7:30. Weekend GO+WEGO combo from CA$22. Check times on gotransit.com: Union Station GO → Niagara Falls GO.",
      "tags": [],
      "nomap": true
     },
@@ -244,7 +244,7 @@
      "t": "~20:20",
      "name": "Train back",
      "q": "Niagara Falls GO Station",
-     "note": "Last weekend train is around 8:20 pm, arriving at Union ~10:40 pm. Confirm in the GO app and take WEGO/Uber to the station by 7:50.",
+     "note": "Last weekend train is around 8:20 pm, arriving at Union ~10:40 pm. Confirm on gotransit.com and take WEGO/Uber to the station by 7:50.",
      "tags": [],
      "lat": 43.1086,
      "lng": -79.0636
@@ -1008,7 +1008,7 @@
    "d": false
   },
   {
-   "t": "Check Sunday's train times in the GO app",
+   "t": "Check Sunday's train times on gotransit.com",
    "d": false
   },
   {
