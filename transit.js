@@ -28,7 +28,7 @@ st(120,92,'Spadina',Y,{hub:1,a:'end',dy:-8})+
 st(160,92,'St George',Y,{hub:1,dx:4,dy:-8})+
 st(160,122,'Museum',Y,{me:1,sub:'ROM'})+
 st(160,152,"Queen's Park",Y,{me:1,sub:'U of T'})+
-st(160,182,'St Patrick',Y,{me:1,sub:'AGO'})+
+st(160,182,'St Patrick',Y,{sub:'AGO'})+
 st(160,212,'Osgoode',Y,{me:1,sub:'City Hall · Cavalcade'})+
 '<circle cx="160" cy="242" r="4" fill="#fff" stroke="'+Y+'" stroke-width="2.5"/>'+
 st(208,288,'Union',Y,{hub:1,a:'middle',dx:0,dy:-12,me:1})+
@@ -56,7 +56,7 @@ const leg=[[Y,'Line 1 Yonge–University (subway)'],[G,'Line 2 Bloor–Danforth 
 const rows=[
 ['Union','Line 1 · UP Express · GO · 510 streetcar','Airport train, CN Tower, aquarium, ferry, Niagara GO train','Sat 28, Mon 30, Thu 3, Sun 29, Sat 5'],
 ['College St (510 stop)','510 Spadina streetcar','Your hostel and Cecil St (2–5 min walk)','Every day downtown'],
-["St Patrick",'Line 1','AGO (5 min walk)','Sat 28'],
+
 ["Osgoode / Queen",'Line 1','Nathan Phillips Square, Cavalcade of Lights','Sat 28'],
 ['TMU (was Dundas)','Line 1','Eaton Centre, Sankofa Square','Sat 28, Thu 3'],
 ["Queen's Park",'Line 1','Queen\'s Park, U of T campus','Mon 30'],

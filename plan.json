@@ -1,5 +1,5 @@
 {
- "version": "2026-11-27c",
+ "version": "2026-11-27d",
  "days": [
   {
    "id": "d1",
@@ -71,25 +71,11 @@
      "gab": 5
     },
     {
-     "id": "a6",
-     "t": "13:00",
-     "name": "AGO – Art Gallery of Ontario",
-     "q": "Art Gallery of Ontario",
-     "note": "CityPASS attraction #1. Allow about 1.5 h.",
-     "tags": [
-      "citypass"
-     ],
-     "lat": 43.6536,
-     "lng": -79.3925,
-     "about": "One of North America's big art museums, with a huge Canadian collection, including the Group of Seven landscapes.",
-     "fact": "Its 2008 makeover was designed by Frank Gehry, who grew up a few blocks away. Look for the twisting wooden staircase."
-    },
-    {
      "id": "a7",
-     "t": "14:30",
+     "t": "13:00",
      "name": "Graffiti Alley",
      "q": "Graffiti Alley Toronto",
-     "note": "Optional, if you still have energy.",
+     "note": "Murals behind Queen St W, 10 min from Chinatown. Then back to the hostel for a rest.",
      "tags": [],
      "lat": 43.6481,
      "lng": -79.3978,
@@ -337,10 +323,8 @@
      "t": "11:30",
      "name": "ROM – Royal Ontario Museum",
      "q": "Royal Ontario Museum",
-     "note": "CityPASS. Greece, China and dinosaurs. Try the butter tart in the café.",
-     "tags": [
-      "citypass"
-     ],
+     "note": "Buy the ticket online or at the door. Greece, China and dinosaurs. Butter tart in the café.",
+     "tags": [],
      "lat": 43.6677,
      "lng": -79.3948,
      "about": "Canada's biggest museum of world culture and natural history, with dinosaurs, mummies and the Crystal.",
@@ -537,7 +521,7 @@
      "t": "13:30",
      "name": "Lunch at Pai",
      "q": "Pai Northern Thai Kitchen 18 Duncan St",
-     "note": "Pad thai (your friend loved it). Or something quick.",
+     "note": "Pad thai (your friend loved it). No rush today: take your time.",
      "tags": [
       "food"
      ],
@@ -547,30 +531,23 @@
      "gab": 5
     },
     {
-     "id": "e6",
-     "t": "14:30",
-     "name": "Ripley's Aquarium",
-     "q": "Ripley's Aquarium of Canada",
-     "note": "CityPASS. About 1 hour.",
-     "tags": [
-      "citypass"
-     ],
-     "lat": 43.6424,
-     "lng": -79.386,
-     "about": "Canada's biggest indoor aquarium, with about 20,000 animals, jellyfish rooms and a shark tunnel.",
-     "fact": "The Dangerous Lagoon has North America's longest underwater moving walkway, with sharks swimming over your head.",
-     "img": "ripleys",
-     "gab": 3
+     "id": "e10",
+     "t": "14:45",
+     "name": "Union Station & the PATH",
+     "q": "Union Station Toronto",
+     "lat": 43.6453,
+     "lng": -79.3806,
+     "note": "Free time: peek into Union's Great Hall and walk part of the PATH, the underground city, toward the CN Tower.",
+     "tags": [],
+     "fact": "The PATH is about 30 km of underground walkways linking downtown buildings, handy on cold days."
     },
     {
      "id": "e7",
      "t": "15:45",
      "name": "CN Tower at sunset",
      "q": "CN Tower",
-     "note": "CityPASS. Sunset around 4:40 pm. Book your time slot in the CityPASS app.",
-     "tags": [
-      "citypass"
-     ],
+     "note": "Buy the ticket online that morning if the sky looks clear. Sunset ~4:40 pm. Glass floor on the main deck.",
+     "tags": [],
      "lat": 43.6426,
      "lng": -79.3871,
      "about": "The symbol of the city, with a glass floor and views over the lake and, on clear days, all the way toward Niagara.",
@@ -628,9 +605,8 @@
      "t": "9:30",
      "name": "Casa Loma (Christmas at the Castle)",
      "q": "Casa Loma Toronto",
-     "note": "CityPASS. Today is the first day of the Christmas decor. Ask if the CityPASS covers the Christmas version or needs an upgrade.",
+     "note": "Buy tickets online ahead. Today is the first day of the Christmas decor, so check the price for the Christmas version.",
      "tags": [
-      "citypass",
       "xmas"
      ],
      "lat": 43.678,
@@ -831,6 +807,32 @@
  ],
  "ideas": [
   {
+   "id": "a6",
+   "t": "13:00",
+   "name": "AGO – Art Gallery of Ontario",
+   "q": "Art Gallery of Ontario",
+   "note": "Allow about 1.5 h.",
+   "tags": [],
+   "lat": 43.6536,
+   "lng": -79.3925,
+   "about": "One of North America's big art museums, with a huge Canadian collection, including the Group of Seven landscapes.",
+   "fact": "Its 2008 makeover was designed by Frank Gehry, who grew up a few blocks away. Look for the twisting wooden staircase."
+  },
+  {
+   "id": "e6",
+   "t": "14:30",
+   "name": "Ripley's Aquarium",
+   "q": "Ripley's Aquarium of Canada",
+   "note": "About 1 hour.",
+   "tags": [],
+   "lat": 43.6424,
+   "lng": -79.386,
+   "about": "Canada's biggest indoor aquarium, with about 20,000 animals, jellyfish rooms and a shark tunnel.",
+   "fact": "The Dangerous Lagoon has North America's longest underwater moving walkway, with sharks swimming over your head.",
+   "img": "ripleys",
+   "gab": 3
+  },
+  {
    "id": "i1",
    "t": "",
    "name": "Hockey Hall of Fame",
@@ -1000,7 +1002,11 @@
  ],
  "todo": [
   {
-   "t": "Buy the CityPASS (valid 9 days from first use)",
+   "t": "CN Tower ticket online on Thursday morning (if clear)",
+   "d": false
+  },
+  {
+   "t": "Casa Loma ticket online for Friday",
    "d": false
   },
   {
