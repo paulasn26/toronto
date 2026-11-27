@@ -1,5 +1,5 @@
 {
- "version": "2026-11-27i",
+ "version": "2026-11-27j",
  "days": [
   {
    "id": "d1",
@@ -75,7 +75,7 @@
      "t": "13:00",
      "name": "Graffiti Alley",
      "q": "Graffiti Alley Toronto",
-     "note": "Quick stop, ~20 min. Then the 501 Queen streetcar east to the Eaton Centre (~10 min).",
+     "note": "Quick stop, ~20 min. Then keep walking west along Queen St W.",
      "tags": [],
      "lat": 43.6481,
      "lng": -79.3978,
@@ -85,8 +85,22 @@
      "credit": "Photo: mark.watmough, Wikimedia Commons, CC BY 2.0"
     },
     {
+     "id": "a12",
+     "t": "13:20",
+     "name": "Queen West → Trinity Bellwoods → Ossington",
+     "q": "Ossington Ave & Queen St W Toronto",
+     "lat": 43.6446,
+     "lng": -79.4198,
+     "tags": [
+      "shopping"
+     ],
+     "note": "~25 min walk from Graffiti Alley: indie shops and cafés on Queen West, cut through Trinity Bellwoods Park, end at Ossington Ave. Then the 501 Queen streetcar east to the Eaton Centre (~20 min).",
+     "about": "Queen West is Toronto's indie fashion and design strip; Ossington is the trendy street of small boutiques, cafés and bars just west of it.",
+     "fact": "Vogue once called Queen West one of the coolest neighbourhoods in the world."
+    },
+    {
      "id": "a11",
-     "t": "13:40",
+     "t": "14:45",
      "name": "Black Friday shopping at the Eaton Centre",
      "q": "CF Toronto Eaton Centre",
      "lat": 43.6544,
@@ -572,13 +586,25 @@
      "gab": 5
     },
     {
-     "id": "e10",
+     "id": "i1",
      "t": "14:45",
+     "name": "Hockey Hall of Fame",
+     "q": "Hockey Hall of Fame Toronto",
+     "note": "~1h15. Ticket ~CA$25–30 (check hhof.com). Inside Brookfield Place, 5 min from Union through the PATH. See the real Stanley Cup and try the shooting games.",
+     "tags": [],
+     "lat": 43.6473,
+     "lng": -79.3772,
+     "fact": "It's in an 1885 bank building, and the real Stanley Cup lives here when it isn't travelling.",
+     "about": "A museum all about hockey, Canada's national passion: trophies, jerseys, and interactive games where you shoot on a virtual goalie."
+    },
+    {
+     "id": "e10",
+     "t": "16:15",
      "name": "Union Station & the PATH",
      "q": "Union Station Toronto",
      "lat": 43.6453,
      "lng": -79.3806,
-     "note": "Free time: Union's Great Hall and the PATH underground city. Plan B: if Monday was cloudy, go up the CN Tower now (sunset ~4:40 pm).",
+     "note": "Free time: Union's Great Hall and the PATH underground city. Plan B: if Monday was cloudy, go up the CN Tower instead of the Hall of Fame (sunset ~4:40 pm).",
      "tags": [],
      "fact": "The PATH is about 30 km of underground walkways linking downtown buildings, handy on cold days."
     },
@@ -699,14 +725,15 @@
     {
      "id": "b5",
      "t": "19:30",
-     "name": "Celebrate: Bar Raval or Bar Pompette",
-     "q": "Bar Raval 505 College St",
-     "note": "Tapas at Raval (Michelin Bib Gourmand) or a cocktail at Pompette (walk-in). Or skate at Nathan Phillips.",
+     "name": "Celebrate in Little Italy",
+     "q": "Little Italy College St Toronto",
+     "note": "Evening option: College St between Bathurst and Ossington, ~10 min from Cecil on the 506 streetcar. Tapas at Bar Raval (Michelin Bib Gourmand) or a cocktail at Bar Pompette (walk-in), both right here. Or skate at Nathan Phillips.",
      "tags": [
       "food"
      ],
-     "lat": 43.6557,
-     "lng": -79.4108
+     "lat": 43.6555,
+     "lng": -79.414,
+     "about": "Toronto's old Italian neighbourhood, now a lively strip of restaurants, patios and bars."
     }
    ],
    "iso": "2026-12-04"
@@ -858,17 +885,6 @@
    "fact": "The Dangerous Lagoon has North America's longest underwater moving walkway, with sharks swimming over your head.",
    "img": "ripleys",
    "gab": 3
-  },
-  {
-   "id": "i1",
-   "t": "",
-   "name": "Hockey Hall of Fame",
-   "q": "Hockey Hall of Fame",
-   "note": "Very Canadian, paid. Near Union.",
-   "tags": [],
-   "lat": 43.6473,
-   "lng": -79.3772,
-   "fact": "It's in an 1885 bank building, and the real Stanley Cup lives here when it isn't travelling."
   },
   {
    "id": "i2",
