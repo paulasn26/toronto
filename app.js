@@ -105,7 +105,7 @@ function renderIdeas(){
 }
 function calc(){const n=v=>parseFloat((v||'').replace(',','.'));const p=n($('#cp').value),g=+$('#cg').value,r=n($('#cr').value);if(!(p>0)){$('#ct').textContent='–';$('#cb').textContent='';return}const t=p*1.13*(1+g/100);$('#ct').textContent='CA$ '+t.toFixed(2);$('#cb').textContent=r>0?'≈ R$ '+(t*r).toFixed(2).replace('.',','):'Add the exchange rate to see it in reais'}
 function asText(){return "Paula's Toronto\n\n"+S.days.map(d=>(d.date||d.tab)+' – '+d.title+'\n'+d.items.map((x,i)=>(i+1)+'. '+(x.t?x.t+' ':'')+x.name).join('\n')+'\nRoute: '+gmaps(d.items)).join('\n\n')}
-function current(){const h=(location.hash||'').slice(1);if(h==='ideas')return 'ideas';const m=h.match(/^day-(\d+)$/);return m&&S.days[+m[1]-1]?S.days[+m[1]-1].id:(S.days.find(d=>d.iso===todayISO())||S.days[0]).id}
+function current(){const h=(location.hash||'').slice(1);if(h==='ideas')return 'ideas';if(h==='transit')return 'transit';const m=h.match(/^day-(\d+)$/);return m&&S.days[+m[1]-1]?S.days[+m[1]-1].id:(S.days.find(d=>d.iso===todayISO())||S.days[0]).id}
 function countdown(){const t=todayISO(),a=S.days[0].iso,b=S.days[S.days.length-1].iso;if(t<a){const n=Math.round((new Date(a)-new Date(t))/864e5);return n===1?'Tomorrow!':n+' days to go'}if(t<=b)return 'Day '+(Math.round((new Date(t)-new Date(a))/864e5)+1)+' of the trip';return 'Trip done'}
 let LM=null;
 function initMap(d){
@@ -128,9 +128,9 @@ function initMap(d){
 function render(){
   const cur=current(),t=todayISO();
   $('#count').textContent=countdown();
-  $('#tabs').innerHTML=S.days.map((d,i)=>'<a href="#day-'+(i+1)+'"'+(cur===d.id?' aria-current="page"':'')+(d.iso===t?' class="today"':'')+'>'+esc(d.tab)+'<small>'+(d.iso===t?'Today':d.items.length+' stops')+'</small></a>').join('')+'<a href="#ideas"'+(cur==='ideas'?' aria-current="page"':'')+'>Ideas<small>& tools</small></a>';
-  $('#view').innerHTML=cur==='ideas'?renderIdeas():renderDay(day(cur));
-  if(cur!=='ideas')initMap(day(cur));
+  $('#tabs').innerHTML=S.days.map((d,i)=>'<a href="#day-'+(i+1)+'"'+(cur===d.id?' aria-current="page"':'')+(d.iso===t?' class="today"':'')+'>'+esc(d.tab)+'<small>'+(d.iso===t?'Today':d.items.length+' stops')+'</small></a>').join('')+'<a href="#transit"'+(cur==='transit'?' aria-current="page"':'')+'>Transit<small>metro & tram</small></a>'+'<a href="#ideas"'+(cur==='ideas'?' aria-current="page"':'')+'>Ideas<small>& tools</small></a>';
+  $('#view').innerHTML=cur==='ideas'?renderIdeas():cur==='transit'?(window.TRANSIT_HTML||''):renderDay(day(cur));
+  if(cur!=='ideas'&&cur!=='transit')initMap(day(cur));else if(LM){LM.remove();LM=null}
   const tb=$('#tabs [aria-current]');if(tb)tb.scrollIntoView({inline:'center',block:'nearest'});
   if(cur==='ideas'){['#cp','#cg','#cr'].forEach(s=>$(s).addEventListener('input',calc));$('#cr').addEventListener('change',()=>{S.rate=$('#cr').value;save()});calc();if(S.saved)$('#savedat').textContent='Last change saved '+new Date(S.saved).toLocaleString()}
 }

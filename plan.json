@@ -1,5 +1,5 @@
 {
- "version": "2026-11-27a",
+ "version": "2026-11-27b",
  "days": [
   {
    "id": "d1",
@@ -157,7 +157,7 @@
      "t": "8:20",
      "name": "GO train from Union",
      "q": "Union Station Toronto",
-     "note": "Leave the hostel ~7:30 (510 streetcar). Weekend GO+WEGO combo from CA$22. Check times in the GO app: Union Station GO → Niagara Falls GO.",
+     "note": "Sunday subway and streetcars start ~8 am, so walk to Union (~35 min) or take an Uber (~10 min), leaving ~7:30. Weekend GO+WEGO combo from CA$22. Search in the GO app: Union Station GO → Niagara Falls GO.",
      "tags": [],
      "nomap": true
     },
