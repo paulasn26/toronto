@@ -1,5 +1,5 @@
 {
- "version": "2026-11-27j",
+ "version": "2026-11-27k",
  "days": [
   {
    "id": "d1",
@@ -586,25 +586,13 @@
      "gab": 5
     },
     {
-     "id": "i1",
-     "t": "14:45",
-     "name": "Hockey Hall of Fame",
-     "q": "Hockey Hall of Fame Toronto",
-     "note": "~1h15. Ticket ~CA$25–30 (check hhof.com). Inside Brookfield Place, 5 min from Union through the PATH. See the real Stanley Cup and try the shooting games.",
-     "tags": [],
-     "lat": 43.6473,
-     "lng": -79.3772,
-     "fact": "It's in an 1885 bank building, and the real Stanley Cup lives here when it isn't travelling.",
-     "about": "A museum all about hockey, Canada's national passion: trophies, jerseys, and interactive games where you shoot on a virtual goalie."
-    },
-    {
      "id": "e10",
-     "t": "16:15",
+     "t": "14:45",
      "name": "Union Station & the PATH",
      "q": "Union Station Toronto",
      "lat": 43.6453,
      "lng": -79.3806,
-     "note": "Free time: Union's Great Hall and the PATH underground city. Plan B: if Monday was cloudy, go up the CN Tower instead of the Hall of Fame (sunset ~4:40 pm).",
+     "note": "Free time: Union's Great Hall and the PATH underground city. Plan B: if Monday was cloudy, go up the CN Tower now (sunset ~4:40 pm).",
      "tags": [],
      "fact": "The PATH is about 30 km of underground walkways linking downtown buildings, handy on cold days."
     },
@@ -860,6 +848,17 @@
   }
  ],
  "ideas": [
+  {
+   "id": "i1",
+   "t": "",
+   "name": "Hockey Hall of Fame",
+   "q": "Hockey Hall of Fame Toronto",
+   "note": "Paid (~CA$25–30). Near Union.",
+   "tags": [],
+   "lat": 43.6473,
+   "lng": -79.3772,
+   "fact": "It's in an 1885 bank building, and the real Stanley Cup lives here when it isn't travelling."
+  },
   {
    "id": "a6",
    "t": "13:00",
