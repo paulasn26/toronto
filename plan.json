@@ -1,5 +1,5 @@
 {
- "version": "2026-11-27l",
+ "version": "2026-11-28a",
  "days": [
   {
    "id": "d1",
@@ -610,6 +610,20 @@
      "lng": -79.3807
     },
     {
+     "id": "i11",
+     "t": "19:00",
+     "name": "IKEA Downtown (candles)",
+     "q": "IKEA Toronto Downtown 382 Yonge St",
+     "note": "5-min walk north of the Eaton Centre (382 Yonge St, at Gerrard). Candles for CA$1–4. Open until 9 pm.",
+     "tags": [
+      "shopping"
+     ],
+     "lat": 43.6585,
+     "lng": -79.3818,
+     "img": "ikea",
+     "gab": 5
+    },
+    {
      "id": "e9",
      "t": "20:00",
      "name": "37 Cecil St",
@@ -992,20 +1006,6 @@
    ],
    "lat": 43.6561,
    "lng": -79.383
-  },
-  {
-   "id": "i11",
-   "t": "",
-   "name": "IKEA Downtown (candles)",
-   "q": "IKEA Toronto Downtown 382 Yonge St",
-   "note": "Candles for CA$1–4. At Yonge & Gerrard (382 Yonge St), a 5-min walk north of the Eaton Centre: easy to add on Saturday or Thursday when you're shopping there. Open until 9 pm (Sun until 7).",
-   "tags": [
-    "shopping"
-   ],
-   "lat": 43.6585,
-   "lng": -79.3818,
-   "img": "ikea",
-   "gab": 5
   },
   {
    "id": "i12",
