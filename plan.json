@@ -1,5 +1,5 @@
 {
- "version": "2026-11-29h",
+ "version": "2026-11-29i",
  "days": [
   {
    "id": "d1",
@@ -204,34 +204,36 @@
      "img": "skywheel"
     },
     {
+     "id": "f5",
+     "t": "14:45",
+     "name": "Niagara Parks Power Station",
+     "q": "Niagara Parks Power Station",
+     "note": "Indoor plan for the rain: ~CA$32, ~1h30. Tunnel down to the base of the falls. 5 min walk south of Table Rock (Blue Line back from Clifton Hill).",
+     "tags": [],
+     "lat": 43.0752,
+     "lng": -79.0791,
+     "about": "A restored hydroelectric plant turned museum, with a tunnel that ends on a platform at river level.",
+     "fact": "It made power from 1905 to 2006. The tunnel is about 670 m long.",
+     "img": "power",
+     "gab": 3
+    },
+    {
      "id": "f9",
-     "t": "14:30",
-     "name": "Walk the Niagara Parkway",
+     "t": "16:30",
+     "name": "Table Rock (break)",
      "q": "Niagara Parkway Niagara Falls",
-     "note": "Walk down to the river and along Queen Victoria Park toward the American Falls and Rainbow Bridge.",
+     "note": "Indoor shops and café while it gets dark. Journey Behind the Falls is here too (paid, optional).",
      "tags": [],
      "lat": 43.0835,
      "lng": -79.0745,
      "about": "The riverside promenade facing the American Falls and the Rainbow Bridge."
     },
     {
-     "id": "f11",
-     "t": "16:00",
-     "name": "Skylon Tower",
-     "q": "Skylon Tower Niagara Falls",
-     "lat": 43.0849,
-     "lng": -79.0797,
-     "tags": [],
-     "note": "CA$18 (official site). Sunset ~4:45 pm from 236 m up. Your boss's tip.",
-     "about": "Observation tower right above the falls, with yellow 'bug' elevators on the outside.",
-     "fact": "The elevator ride to the top takes 52 seconds."
-    },
-    {
      "id": "f6",
-     "t": "17:15",
+     "t": "17:00",
      "name": "Winter Festival of Lights",
      "q": "Queen Victoria Park Niagara Falls",
-     "note": "Free. Festival displays in Queen Victoria Park from 5 pm. Light show on the Horseshoe Falls at 6 pm and 7 pm (5 min). Dinner around here.",
+     "note": "Free. Festival displays in Queen Victoria Park from 5 pm (between Table Rock and Clifton Hill). Then the Horseshoe Falls light show at 6 pm (and 7 pm), 5 min, from the railing. Dinner around here.",
      "tags": [
       "xmas"
      ],
@@ -850,6 +852,18 @@
  ],
  "ideas": [
   {
+   "id": "f11",
+   "t": "",
+   "name": "Skylon Tower",
+   "q": "Skylon Tower Niagara Falls",
+   "lat": 43.0849,
+   "lng": -79.0797,
+   "tags": [],
+   "note": "Skipped (rain). CA$18, 236 m view over the falls.",
+   "about": "Observation tower right above the falls, with yellow 'bug' elevators on the outside.",
+   "fact": "The elevator ride to the top takes 52 seconds."
+  },
+  {
    "id": "e10",
    "t": "",
    "name": "Union Station & the PATH",
@@ -1025,20 +1039,6 @@
    "lat": 43.255,
    "lng": -79.0717,
    "fact": "It was the first capital of Upper Canada, in 1792."
-  },
-  {
-   "id": "f5",
-   "t": "",
-   "name": "Niagara Parks Power Station",
-   "q": "Niagara Parks Power Station",
-   "note": "~CA$32, ~1h. Tunnel down to the base of the falls. Pick this OR the outlet, not both.",
-   "tags": [],
-   "lat": 43.0752,
-   "lng": -79.0791,
-   "about": "A restored hydroelectric plant turned museum, with a tunnel that ends on a platform at river level.",
-   "fact": "It made power from 1905 to 2006. The tunnel is about 670 m long.",
-   "img": "power",
-   "gab": 3
   },
   {
    "id": "f10",
