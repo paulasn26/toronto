@@ -162,6 +162,8 @@ document.addEventListener('click',async e=>{
   if(b.id==='share'){const url=location.origin+location.pathname+'#p='+await packPlan();if(navigator.share){try{await navigator.share({title:"Paula's Toronto",url});return}catch(err){if(err&&err.name==='AbortError')return}}navigator.clipboard.writeText(url).then(()=>status('Link copied'),()=>status("Couldn't copy here"));return}
   if(b.id==='reset'){if(b.dataset.sure){S=JSON.parse(JSON.stringify(DEF));delete S.version;localStorage.removeItem(KEY);render();status('Back to the original plan')}else{b.dataset.sure='1';b.textContent='Tap again to confirm'}return}
   if(b.id==='ban-new'){S=JSON.parse(JSON.stringify(DEF));delete S.version;save('Loaded the new plan');banner('');return}
+  if(b.id==='ban-ok'){banner('');return}
+  if(b.id==='ban-old'){S=window.__old;ls.set(KEY,{base:DEF.version,plan:S});banner('');render();return}
   if(b.id==='ban-keep'){ls.set(KEY,{base:DEF.version,plan:S});banner('');return}
   if(b.id==='ban-use'){S=window.__shared;save('Shared version saved on this phone');banner('');history.replaceState(null,'',location.pathname);return}
   if(b.id==='ban-ignore'){banner('');history.replaceState(null,'',location.pathname);render();return}
@@ -190,7 +192,11 @@ async function start(){
   try{DEF=await get('plan.json')}catch(e){$('#view').innerHTML='<p class="note">Couldn\'t load the plan. Check your connection and reload.</p>';return}
   try{WX=await get('weather.json')}catch(e){}
   const saved=ls.get(KEY);
-  if(saved&&saved.plan&&Array.isArray(saved.plan.days)){S=saved.plan;if(saved.base!==DEF.version)banner('<span>Claude published a new version of the plan. Your changes are still here.</span><span class="links" style="margin:0"><button class="btn sm" id="ban-keep">Keep mine</button><button class="btn sm" id="ban-new">Load the new plan</button></span>')}
+  if(saved&&saved.plan&&Array.isArray(saved.plan.days)){
+    if(saved.base!==DEF.version){const old=saved.plan,done={},td={};old.days.forEach(d=>d.items.forEach(x=>{if(x.done)done[x.id]=1}));(old.todo||[]).forEach(t=>{if(t.d)td[t.t]=1});
+      S=JSON.parse(JSON.stringify(DEF));delete S.version;S.days.forEach(d=>d.items.forEach(x=>{if(done[x.id])x.done=true}));(S.todo||[]).forEach(t=>{if(td[t.t])t.d=true});if(old.rate)S.rate=old.rate;
+      window.__old=old;ls.set(KEY,{base:DEF.version,plan:S});banner('<span>Plan updated ✓ (your ticks were kept).</span><span class="links" style="margin:0"><button class="btn sm" id="ban-ok">OK</button><button class="btn sm" id="ban-old">Undo: keep my old version</button></span>')}
+    else S=saved.plan}
   else{S=JSON.parse(JSON.stringify(DEF));delete S.version}
   if(location.hash.startsWith('#p=')){try{window.__shared=await unpackPlan(location.hash.slice(3));banner('<span>Someone shared their version of this plan with you.</span><span class="links" style="margin:0"><button class="btn sm" id="ban-ignore">Ignore</button><button class="btn sm pri" id="ban-use">Use this version</button></span>');history.replaceState(null,'','#')}catch(e){status("That shared link didn't work")}}
   render();
