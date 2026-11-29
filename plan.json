@@ -1,5 +1,5 @@
 {
- "version": "2026-11-29d",
+ "version": "2026-11-29e",
  "days": [
   {
    "id": "d1",
@@ -416,7 +416,7 @@
      "t": "15:45",
      "name": "CN Tower at sunset",
      "q": "CN Tower",
-     "note": "Decide that morning: if the sky looks clear, buy the ticket online. Sunset ~4:40 pm. Plan B: Thursday afternoon.",
+     "note": "If the sky looks clear, buy the ticket online that morning. Sunset ~4:40 pm. Plan B (bad weather): go to IKEA Downtown instead (382 Yonge, 10 min from Union on Line 1 to College) and do the CN Tower on Thursday in IKEA's slot.",
      "tags": [],
      "lat": 43.6426,
      "lng": -79.3871,
@@ -633,7 +633,7 @@
      "t": "19:15",
      "name": "IKEA Downtown (candles)",
      "q": "IKEA Toronto Downtown 382 Yonge St",
-     "note": "5-min walk north of the Eaton Centre (382 Yonge St, at Gerrard). Candles for CA$1–4. Open until 9 pm.",
+     "note": "5-min walk north of the Eaton Centre (382 Yonge St). Candles for CA$1–4. Open until 9 pm. If you did IKEA on Monday (bad weather), go up the CN Tower here instead: night view, open until ~10 pm.",
      "tags": [
       "shopping"
      ],
