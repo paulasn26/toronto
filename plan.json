@@ -1,5 +1,5 @@
 {
- "version": "2026-11-29f",
+ "version": "2026-11-29g",
  "days": [
   {
    "id": "d1",
@@ -680,23 +680,11 @@
      "lng": -79.3966
     },
     {
-     "id": "t3",
-     "t": "12:15",
-     "name": "Quick lunch near Cecil",
-     "q": "Chinatown Spadina Ave Toronto",
-     "lat": 43.6534,
-     "lng": -79.3985,
-     "tags": [
-      "food"
-     ],
-     "note": "Chinatown/Kensington are 5 min away. Leave by 12:45."
-    },
-    {
      "id": "b2",
-     "t": "12:45",
+     "t": "12:40",
      "name": "Casa Loma (Christmas at the Castle)",
      "q": "Casa Loma Toronto",
-     "note": "First day of the Christmas decor! Ticket: 'Christmas At The Castle', Fri Dec 4 (9:30 am–5 pm) on TicketWeb. 510 streetcar to Spadina station → Line 1 one stop to Dupont → walk up (~25 min). ~1h30.",
+     "note": "Leave Cecil ~12:05: 510 streetcar north to Spadina station (~10 min) → Line 1 one stop to Dupont → ~10 min walk up. Ticket: 'Christmas At The Castle', Fri Dec 4. Stay ~1h30. Grab a snack at the café (no lunch break today).",
      "tags": [
       "xmas"
      ],
@@ -709,10 +697,10 @@
     },
     {
      "id": "b3",
-     "t": "14:15",
+     "t": "14:10",
      "name": "Baldwin Steps",
      "q": "Baldwin Steps Toronto",
-     "note": "City view, then walk down to Dupont station (Line 1 north to the outlet).",
+     "note": "10 min: view from the top, then walk down to Dupont station (~8 min).",
      "tags": [],
      "lat": 43.6775,
      "lng": -79.4078,
@@ -723,10 +711,10 @@
     },
     {
      "id": "b4",
-     "t": "14:30",
+     "t": "15:30",
      "name": "Vaughan Mills (outlet)",
      "q": "Vaughan Mills",
-     "note": "Dupont → Line 1 to Vaughan Metropolitan Centre (~35 min) + YRT bus 20 (included). Arrive ~15:15, shop until 9 pm. Tommy: extra 15% with your email.",
+     "note": "Dupont 14:30 → Line 1 to Vaughan Metropolitan Centre (~30 min) → YRT bus 20 (~20 min incl. wait, included in the fare). Shop ~15:30–21:00 (closes 9 pm). Back to Cecil ~22:15. Tommy: extra 15% with your email.",
      "tags": [
       "shopping"
      ],
@@ -740,10 +728,10 @@
     },
     {
      "id": "b5",
-     "t": "21:30",
+     "t": "22:30",
      "name": "Celebrate in Little Italy",
      "q": "Little Italy College St Toronto",
-     "note": "Optional, if you still have energy: late drinks to celebrate. Bar Pompette or Bar Raval (open late), College St, ~10 min from Cecil on the 506 streetcar.",
+     "note": "Optional, only if you still have energy after the outlet: a late drink at Bar Pompette or Bar Raval (College St, ~10 min from Cecil).",
      "tags": [
       "food"
      ],
