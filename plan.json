@@ -1,5 +1,5 @@
 {
- "version": "2026-11-29i",
+ "version": "2026-11-29j",
  "days": [
   {
    "id": "d1",
@@ -194,7 +194,7 @@
      "t": "13:15",
      "name": "Lunch on Clifton Hill",
      "q": "Clifton Hill Niagara Falls",
-     "note": "Blue Line WEGO from Table Rock (~10 min). Las Vegas vibes. Skip the Hard Rock.",
+     "note": "Blue Line WEGO from Table Rock (~10 min). Lunch, then wander the covered arcades and shops (free to walk around). Skip the Hard Rock.",
      "tags": [
       "food"
      ],
@@ -204,25 +204,11 @@
      "img": "skywheel"
     },
     {
-     "id": "f5",
-     "t": "14:45",
-     "name": "Niagara Parks Power Station",
-     "q": "Niagara Parks Power Station",
-     "note": "Indoor plan for the rain: ~CA$32, ~1h30. Tunnel down to the base of the falls. 5 min walk south of Table Rock (Blue Line back from Clifton Hill).",
-     "tags": [],
-     "lat": 43.0752,
-     "lng": -79.0791,
-     "about": "A restored hydroelectric plant turned museum, with a tunnel that ends on a platform at river level.",
-     "fact": "It made power from 1905 to 2006. The tunnel is about 670 m long.",
-     "img": "power",
-     "gab": 3
-    },
-    {
      "id": "f9",
-     "t": "16:30",
-     "name": "Table Rock (break)",
+     "t": "15:30",
+     "name": "Queen Victoria Park → Table Rock",
      "q": "Niagara Parkway Niagara Falls",
-     "note": "Indoor shops and café while it gets dark. Journey Behind the Falls is here too (paid, optional).",
+     "note": "Walk back along the river (~15 min) to Table Rock: indoor shops and café while it gets dark. Free.",
      "tags": [],
      "lat": 43.0835,
      "lng": -79.0745,
@@ -851,6 +837,20 @@
   }
  ],
  "ideas": [
+  {
+   "id": "f5",
+   "t": "",
+   "name": "Niagara Parks Power Station",
+   "q": "Niagara Parks Power Station",
+   "note": "Indoor plan for the rain: ~CA$32, ~1h30. Tunnel down to the base of the falls. 5 min walk south of Table Rock (Blue Line back from Clifton Hill).",
+   "tags": [],
+   "lat": 43.0752,
+   "lng": -79.0791,
+   "about": "A restored hydroelectric plant turned museum, with a tunnel that ends on a platform at river level.",
+   "fact": "It made power from 1905 to 2006. The tunnel is about 670 m long.",
+   "img": "power",
+   "gab": 3
+  },
   {
    "id": "f11",
    "t": "",
