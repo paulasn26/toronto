@@ -1,5 +1,5 @@
 {
- "version": "2026-11-28a",
+ "version": "2026-11-29a",
  "days": [
   {
    "id": "d1",
@@ -158,16 +158,16 @@
    "items": [
     {
      "id": "f1",
-     "t": "8:20",
+     "t": "8:47",
      "name": "GO train from Union",
      "q": "Union Station Toronto",
-     "note": "Sunday subway and streetcars start ~8 am, so walk to Union (~35 min) or take an Uber (~10 min), leaving ~7:30. Weekend GO+WEGO combo from CA$22. Check times on gotransit.com: Union Station GO → Niagara Falls GO.",
+     "note": "Today: GO train to Burlington + GO bus 12B to Niagara Falls (arrives 10:58). Leave the hostel ~8:05 (510 streetcar) or Uber ~8:15. Show the combo QR to GO staff at Union.",
      "tags": [],
      "nomap": true
     },
     {
      "id": "f2",
-     "t": "10:20",
+     "t": "10:58",
      "name": "Niagara Falls GO",
      "q": "Niagara Falls GO Station",
      "note": "WEGO Green Line to Table Rock (included in the combo).",
@@ -246,7 +246,7 @@
      "t": "17:00",
      "name": "Winter Festival of Lights",
      "q": "Queen Victoria Park Niagara Falls",
-     "note": "Free, every night. The falls light up in colours at 6, 7 and 8 pm.",
+     "note": "Free. Falls lit from ~4:30 pm; 'Sparkling Winter Lights' show at 6 and 7 pm (5 min). Festival displays 5 pm–midnight. No fireworks on Sundays.",
      "tags": [
       "xmas"
      ],
@@ -258,10 +258,10 @@
     },
     {
      "id": "f8",
-     "t": "~20:20",
+     "t": "19:55",
      "name": "Train back",
      "q": "Niagara Falls GO Station",
-     "note": "Last weekend train is around 8:20 pm, arriving at Union ~10:40 pm. Confirm on gotransit.com and take WEGO/Uber to the station by 7:50.",
+     "note": "Direct train back, arrives Union 22:23. Leave the falls on the WEGO ~19:10, after the 7 pm show. Backup: 22:22 (train + bus, arrives 00:38).",
      "tags": [],
      "lat": 43.1086,
      "lng": -79.0636
