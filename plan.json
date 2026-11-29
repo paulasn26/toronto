@@ -1,5 +1,5 @@
 {
- "version": "2026-11-29e",
+ "version": "2026-11-29f",
  "days": [
   {
    "id": "d1",
@@ -273,75 +273,38 @@
    "id": "d3",
    "tab": "Mon 30",
    "date": "Monday, Nov 30",
-   "title": "Casa Loma, U of T, CN Tower & off to the Hilton",
+   "title": "U of T, Yorkville, CN Tower & off to the Hilton",
    "region": "to",
    "items": [
     {
-     "id": "b2",
-     "t": "9:30",
-     "name": "Casa Loma",
-     "q": "Casa Loma Toronto",
-     "note": "Opens 9:30. Buy 'Casa Loma General Admission' for Mon Nov 30 on TicketWeb. (Christmas decor only starts Dec 4.) Leave your bag at the hostel; 510 streetcar north to Spadina station → Line 1 one stop to Dupont → walk up.",
-     "tags": [
-      "xmas"
-     ],
-     "lat": 43.678,
-     "lng": -79.4094,
-     "about": "A real Gothic Revival castle on a hill, with grand halls, a library, a conservatory, towers you can climb and a tunnel to the stables.",
-     "fact": "Sir Henry Pellatt built it in 1911–1914 for about CA$3.5 million, making it North America's largest private home. He went broke and lost it in 1923.",
-     "img": "casa-loma",
+     "id": "c1",
+     "t": "10:00",
+     "name": "Queen's Park",
+     "q": "Ontario Legislative Building",
+     "note": "Sleep in after Niagara. Leave your bag at the hostel (~15 min walk).",
+     "tags": [],
+     "lat": 43.6623,
+     "lng": -79.3916,
+     "about": "The pink stone building in the middle of the park is Ontario's parliament, with free guided tours.",
+     "fact": "Opened in 1893, built from pinkish sandstone.",
+     "img": "queens-park",
      "gab": 5
     },
     {
-     "id": "b3",
-     "t": "11:00",
-     "name": "Baldwin Steps",
-     "q": "Baldwin Steps Toronto",
-     "note": "City view, then walk down to campus (~25 min down Spadina Rd), or Line 1 Dupont → St George.",
+     "id": "c2",
+     "t": "10:20",
+     "name": "Knox College",
+     "q": "Knox College Toronto",
+     "note": "Start of your friend's 'Hogwarts' walk.",
      "tags": [],
-     "lat": 43.6775,
-     "lng": -79.4078,
-     "about": "The 110 steps next to Casa Loma, with a view all the way down to the CN Tower.",
-     "fact": "They date from 1913, the same years as the castle.",
-     "img": "baldwin",
-     "gab": 4
-    },
-    {
-     "id": "c6",
-     "t": "11:45",
-     "name": "Philosopher's Walk",
-     "q": "Philosopher's Walk Toronto",
-     "note": "Start of the U of T walk (reverse order): from Bloor St down to campus.",
-     "tags": [],
-     "lat": 43.6675,
-     "lng": -79.3949,
-     "fact": "The path follows Taddle Creek, which now runs buried underground."
-    },
-    {
-     "id": "c5",
-     "t": "12:05",
-     "name": "Trinity College",
-     "q": "Trinity College Toronto",
-     "note": "",
-     "tags": [],
-     "lat": 43.6654,
-     "lng": -79.3953
-    },
-    {
-     "id": "c4",
-     "t": "12:25",
-     "name": "Hart House",
-     "q": "Hart House Toronto",
-     "note": "Walk under the arch.",
-     "tags": [],
-     "lat": 43.6638,
-     "lng": -79.3946,
-     "about": "A student centre that looks like an Oxford college.",
-     "fact": "Its Great Hall is the classic 'Hogwarts dining hall' comparison."
+     "lat": 43.6613,
+     "lng": -79.3977,
+     "about": "A Gothic stone college with a cloistered courtyard.",
+     "fact": "It's often used as a filming location for movies and TV."
     },
     {
      "id": "c3",
-     "t": "12:45",
+     "t": "10:40",
      "name": "University College",
      "q": "University College Toronto",
      "note": "Pass Convocation Hall and Soldiers' Tower.",
@@ -354,37 +317,44 @@
      "gab": 5
     },
     {
-     "id": "c2",
-     "t": "13:00",
-     "name": "Knox College",
-     "q": "Knox College Toronto",
-     "note": "Your friend's 'Hogwarts' building.",
+     "id": "c4",
+     "t": "11:00",
+     "name": "Hart House",
+     "q": "Hart House Toronto",
+     "note": "Walk under the arch.",
      "tags": [],
-     "lat": 43.6613,
-     "lng": -79.3977,
-     "about": "A Gothic stone college with a cloistered courtyard.",
-     "fact": "It's often used as a filming location for movies and TV."
+     "lat": 43.6638,
+     "lng": -79.3946,
+     "about": "A student centre that looks like an Oxford college.",
+     "fact": "Its Great Hall is the classic 'Hogwarts dining hall' comparison."
     },
     {
-     "id": "c1",
-     "t": "13:15",
-     "name": "Queen's Park",
-     "q": "Ontario Legislative Building",
-     "note": "End of the campus walk.",
+     "id": "c5",
+     "t": "11:20",
+     "name": "Trinity College",
+     "q": "Trinity College Toronto",
+     "note": "",
      "tags": [],
-     "lat": 43.6623,
-     "lng": -79.3916,
-     "about": "The pink stone building in the middle of the park is Ontario's parliament, with free guided tours.",
-     "fact": "Opened in 1893, built from pinkish sandstone.",
-     "img": "queens-park",
-     "gab": 5
+     "lat": 43.6654,
+     "lng": -79.3953
+    },
+    {
+     "id": "c6",
+     "t": "11:40",
+     "name": "Philosopher's Walk",
+     "q": "Philosopher's Walk Toronto",
+     "note": "Ends at Bloor St, next to the ROM (closed Mondays).",
+     "tags": [],
+     "lat": 43.6675,
+     "lng": -79.3949,
+     "fact": "The path follows Taddle Creek, which now runs buried underground."
     },
     {
      "id": "c8",
-     "t": "13:30",
-     "name": "Lunch: Baldwin Village or Yorkville",
+     "t": "12:00",
+     "name": "Yorkville",
      "q": "Yorkville Toronto",
-     "note": "Cheap: Baldwin St (5 min south of campus, close to the hostel). Fancy: Yorkville, 10 min north.",
+     "note": "Fancy neighbourhood, 5 min from Philosopher's Walk. Lunch here or on Baldwin St near the hostel.",
      "tags": [],
      "lat": 43.6708,
      "lng": -79.392,
@@ -392,18 +362,31 @@
      "fact": "In the 1960s it was the city's hippie and folk-music hub, where Joni Mitchell and Neil Young played the coffee houses."
     },
     {
+     "id": "i12",
+     "t": "13:00",
+     "name": "Toronto Reference Library",
+     "q": "Toronto Reference Library",
+     "note": "Free. The big atrium is worth 20 min. 789 Yonge St, 10 min walk from Yorkville.",
+     "tags": [],
+     "lat": 43.6719,
+     "lng": -79.3868,
+     "fact": "There's a Sherlock Holmes room on the 5th floor.",
+     "img": "reference",
+     "gab": 4
+    },
+    {
      "id": "c9",
-     "t": "14:30",
+     "t": "14:00",
      "name": "Pick up your bag",
      "q": "Samesun Toronto, 278 Augusta Ave",
-     "note": "Then the 510 Spadina streetcar to Union.",
+     "note": "Line 1 Bloor-Yonge → St George → walk, or 510 streetcar. Then the 510 to Union.",
      "tags": [],
      "lat": 43.6565,
      "lng": -79.4013
     },
     {
      "id": "c11",
-     "t": "15:15",
+     "t": "15:00",
      "name": "Union: leave your bag",
      "q": "Union Station Toronto",
      "lat": 43.6453,
@@ -659,7 +642,7 @@
    "id": "d6",
    "tab": "Fri 4",
    "date": "Friday, Dec 4",
-   "title": "TCC, outlet & celebration",
+   "title": "TCC, Casa Loma & outlet",
    "region": "to",
    "items": [
     {
@@ -706,14 +689,44 @@
      "tags": [
       "food"
      ],
-     "note": "Chinatown/Kensington are 5 min away. Leave for the outlet ~12:45."
+     "note": "Chinatown/Kensington are 5 min away. Leave by 12:45."
+    },
+    {
+     "id": "b2",
+     "t": "12:45",
+     "name": "Casa Loma (Christmas at the Castle)",
+     "q": "Casa Loma Toronto",
+     "note": "First day of the Christmas decor! Ticket: 'Christmas At The Castle', Fri Dec 4 (9:30 am–5 pm) on TicketWeb. 510 streetcar to Spadina station → Line 1 one stop to Dupont → walk up (~25 min). ~1h30.",
+     "tags": [
+      "xmas"
+     ],
+     "lat": 43.678,
+     "lng": -79.4094,
+     "about": "A real Gothic Revival castle on a hill, with grand halls, a library, a conservatory, towers you can climb and a tunnel to the stables.",
+     "fact": "Sir Henry Pellatt built it in 1911–1914 for about CA$3.5 million, making it North America's largest private home. He went broke and lost it in 1923.",
+     "img": "casa-loma",
+     "gab": 5
+    },
+    {
+     "id": "b3",
+     "t": "14:15",
+     "name": "Baldwin Steps",
+     "q": "Baldwin Steps Toronto",
+     "note": "City view, then walk down to Dupont station (Line 1 north to the outlet).",
+     "tags": [],
+     "lat": 43.6775,
+     "lng": -79.4078,
+     "about": "The 110 steps next to Casa Loma, with a view all the way down to the CN Tower.",
+     "fact": "They date from 1913, the same years as the castle.",
+     "img": "baldwin",
+     "gab": 4
     },
     {
      "id": "b4",
-     "t": "12:45",
+     "t": "14:30",
      "name": "Vaughan Mills (outlet)",
      "q": "Vaughan Mills",
-     "note": "510 streetcar to Spadina station → Line 1 to Vaughan Metropolitan Centre + YRT bus 20 (included). Arrive ~13:45, shop until 9 pm. Tommy: extra 15% with your email.",
+     "note": "Dupont → Line 1 to Vaughan Metropolitan Centre (~35 min) + YRT bus 20 (included). Arrive ~15:15, shop until 9 pm. Tommy: extra 15% with your email.",
      "tags": [
       "shopping"
      ],
@@ -1018,19 +1031,6 @@
    ],
    "lat": 43.6561,
    "lng": -79.383
-  },
-  {
-   "id": "i12",
-   "t": "",
-   "name": "Toronto Reference Library",
-   "q": "Toronto Reference Library",
-   "note": "Beautiful, good for a rest.",
-   "tags": [],
-   "lat": 43.6719,
-   "lng": -79.3868,
-   "fact": "There's a Sherlock Holmes room on the 5th floor.",
-   "img": "reference",
-   "gab": 4
   },
   {
    "id": "i13",
