@@ -1,5 +1,5 @@
 {
- "version": "2026-11-29a",
+ "version": "2026-11-29b",
  "days": [
   {
    "id": "d1",
@@ -158,16 +158,16 @@
    "items": [
     {
      "id": "f1",
-     "t": "8:47",
+     "t": "9:04",
      "name": "GO train from Union",
      "q": "Union Station Toronto",
-     "note": "Today: GO train to Burlington + GO bus 12B to Niagara Falls (arrives 10:58). Leave the hostel ~8:05 (510 streetcar) or Uber ~8:15. Show the combo QR to GO staff at Union.",
+     "note": "Direct GO train from Union, arrives Niagara Falls GO 11:35.",
      "tags": [],
      "nomap": true
     },
     {
      "id": "f2",
-     "t": "10:58",
+     "t": "11:35",
      "name": "Niagara Falls GO",
      "q": "Niagara Falls GO Station",
      "note": "WEGO Green Line to Table Rock (included in the combo).",
@@ -177,7 +177,7 @@
     },
     {
      "id": "f3",
-     "t": "10:45",
+     "t": "12:00",
      "name": "Horseshoe Falls – Table Rock",
      "q": "Table Rock Centre Niagara Falls",
      "note": "Right at the edge of the falls. Wear a waterproof jacket.",
@@ -191,7 +191,7 @@
     },
     {
      "id": "f4",
-     "t": "12:00",
+     "t": "13:00",
      "name": "Lunch on Clifton Hill",
      "q": "Clifton Hill Niagara Falls",
      "note": "Las Vegas vibes. Skip the Hard Rock. SkyWheel if the line is short.",
@@ -205,10 +205,10 @@
     },
     {
      "id": "f5",
-     "t": "13:00",
+     "t": "14:00",
      "name": "Niagara Parks Power Station",
      "q": "Niagara Parks Power Station",
-     "note": "~CA$32. Tunnel down to the base of the falls. Great if it rains. Or swap it for the outlet.",
+     "note": "~CA$32, ~1h. Tunnel down to the base of the falls. Pick this OR the outlet, not both.",
      "tags": [],
      "lat": 43.0752,
      "lng": -79.0791,
@@ -219,7 +219,7 @@
     },
     {
      "id": "f10",
-     "t": "13:00",
+     "t": "14:00",
      "name": "Canada One Outlets (optional)",
      "q": "Canada One Outlets, 7500 Lundy's Ln, Niagara Falls",
      "lat": 43.0897,
@@ -232,7 +232,7 @@
     },
     {
      "id": "f9",
-     "t": "15:30",
+     "t": "15:45",
      "name": "Walk the Niagara Parkway",
      "q": "Niagara Parkway Niagara Falls",
      "note": "Back toward the falls for the sunset (~4:45 pm) and the view of the American Falls.",
