@@ -1,5 +1,5 @@
 {
- "version": "2026-11-29c",
+ "version": "2026-11-29d",
  "days": [
   {
    "id": "d1",
@@ -273,38 +273,75 @@
    "id": "d3",
    "tab": "Mon 30",
    "date": "Monday, Nov 30",
-   "title": "U of T, ROM, CN Tower & off to the Hilton",
+   "title": "Casa Loma, U of T, CN Tower & off to the Hilton",
    "region": "to",
    "items": [
     {
-     "id": "c1",
-     "t": "9:00",
-     "name": "Queen's Park",
-     "q": "Ontario Legislative Building",
-     "note": "Leave your bag at the hostel first.",
-     "tags": [],
-     "lat": 43.6623,
-     "lng": -79.3916,
-     "about": "The pink stone building in the middle of the park is Ontario's parliament, with free guided tours.",
-     "fact": "Opened in 1893, built from pinkish sandstone.",
-     "img": "queens-park",
+     "id": "b2",
+     "t": "9:30",
+     "name": "Casa Loma",
+     "q": "Casa Loma Toronto",
+     "note": "Opens 9:30. Buy 'Casa Loma General Admission' for Mon Nov 30 on TicketWeb. (Christmas decor only starts Dec 4.) Leave your bag at the hostel; 510 streetcar north to Spadina station → Line 1 one stop to Dupont → walk up.",
+     "tags": [
+      "xmas"
+     ],
+     "lat": 43.678,
+     "lng": -79.4094,
+     "about": "A real Gothic Revival castle on a hill, with grand halls, a library, a conservatory, towers you can climb and a tunnel to the stables.",
+     "fact": "Sir Henry Pellatt built it in 1911–1914 for about CA$3.5 million, making it North America's largest private home. He went broke and lost it in 1923.",
+     "img": "casa-loma",
      "gab": 5
     },
     {
-     "id": "c2",
-     "t": "9:30",
-     "name": "Knox College",
-     "q": "Knox College Toronto",
-     "note": "Start of your friend's 'Hogwarts' walk.",
+     "id": "b3",
+     "t": "11:00",
+     "name": "Baldwin Steps",
+     "q": "Baldwin Steps Toronto",
+     "note": "City view, then walk down to campus (~25 min down Spadina Rd), or Line 1 Dupont → St George.",
      "tags": [],
-     "lat": 43.6613,
-     "lng": -79.3977,
-     "about": "A Gothic stone college with a cloistered courtyard.",
-     "fact": "It's often used as a filming location for movies and TV."
+     "lat": 43.6775,
+     "lng": -79.4078,
+     "about": "The 110 steps next to Casa Loma, with a view all the way down to the CN Tower.",
+     "fact": "They date from 1913, the same years as the castle.",
+     "img": "baldwin",
+     "gab": 4
+    },
+    {
+     "id": "c6",
+     "t": "11:45",
+     "name": "Philosopher's Walk",
+     "q": "Philosopher's Walk Toronto",
+     "note": "Start of the U of T walk (reverse order): from Bloor St down to campus.",
+     "tags": [],
+     "lat": 43.6675,
+     "lng": -79.3949,
+     "fact": "The path follows Taddle Creek, which now runs buried underground."
+    },
+    {
+     "id": "c5",
+     "t": "12:05",
+     "name": "Trinity College",
+     "q": "Trinity College Toronto",
+     "note": "",
+     "tags": [],
+     "lat": 43.6654,
+     "lng": -79.3953
+    },
+    {
+     "id": "c4",
+     "t": "12:25",
+     "name": "Hart House",
+     "q": "Hart House Toronto",
+     "note": "Walk under the arch.",
+     "tags": [],
+     "lat": 43.6638,
+     "lng": -79.3946,
+     "about": "A student centre that looks like an Oxford college.",
+     "fact": "Its Great Hall is the classic 'Hogwarts dining hall' comparison."
     },
     {
      "id": "c3",
-     "t": "9:50",
+     "t": "12:45",
      "name": "University College",
      "q": "University College Toronto",
      "note": "Pass Convocation Hall and Soldiers' Tower.",
@@ -317,58 +354,37 @@
      "gab": 5
     },
     {
-     "id": "c4",
-     "t": "10:20",
-     "name": "Hart House",
-     "q": "Hart House Toronto",
-     "note": "Walk under the arch.",
+     "id": "c2",
+     "t": "13:00",
+     "name": "Knox College",
+     "q": "Knox College Toronto",
+     "note": "Your friend's 'Hogwarts' building.",
      "tags": [],
-     "lat": 43.6638,
-     "lng": -79.3946,
-     "about": "A student centre that looks like an Oxford college.",
-     "fact": "Its Great Hall is the classic 'Hogwarts dining hall' comparison."
+     "lat": 43.6613,
+     "lng": -79.3977,
+     "about": "A Gothic stone college with a cloistered courtyard.",
+     "fact": "It's often used as a filming location for movies and TV."
     },
     {
-     "id": "c5",
-     "t": "10:45",
-     "name": "Trinity College",
-     "q": "Trinity College Toronto",
-     "note": "",
+     "id": "c1",
+     "t": "13:15",
+     "name": "Queen's Park",
+     "q": "Ontario Legislative Building",
+     "note": "End of the campus walk.",
      "tags": [],
-     "lat": 43.6654,
-     "lng": -79.3953
-    },
-    {
-     "id": "c6",
-     "t": "11:10",
-     "name": "Philosopher's Walk",
-     "q": "Philosopher's Walk Toronto",
-     "note": "",
-     "tags": [],
-     "lat": 43.6675,
-     "lng": -79.3949,
-     "fact": "The path follows Taddle Creek, which now runs buried underground."
-    },
-    {
-     "id": "c7",
-     "t": "11:30",
-     "name": "ROM – Royal Ontario Museum",
-     "q": "Royal Ontario Museum",
-     "note": "Buy the ticket online or at the door. Greece, China and dinosaurs. Butter tart in the café.",
-     "tags": [],
-     "lat": 43.6677,
-     "lng": -79.3948,
-     "about": "Canada's biggest museum of world culture and natural history, with dinosaurs, mummies and the Crystal.",
-     "fact": "The jagged glass 'Crystal' entrance by Daniel Libeskind opened in 2007.",
-     "img": "rom",
-     "gab": 4
+     "lat": 43.6623,
+     "lng": -79.3916,
+     "about": "The pink stone building in the middle of the park is Ontario's parliament, with free guided tours.",
+     "fact": "Opened in 1893, built from pinkish sandstone.",
+     "img": "queens-park",
+     "gab": 5
     },
     {
      "id": "c8",
      "t": "13:30",
-     "name": "Yorkville",
+     "name": "Lunch: Baldwin Village or Yorkville",
      "q": "Yorkville Toronto",
-     "note": "Fancy neighbourhood, 5 min from the ROM. Optional, keep it short.",
+     "note": "Cheap: Baldwin St (5 min south of campus, close to the hostel). Fancy: Yorkville, 10 min north.",
      "tags": [],
      "lat": 43.6708,
      "lng": -79.392,
@@ -521,7 +537,7 @@
    "id": "d5",
    "tab": "Thu 3",
    "date": "Thursday, Dec 3",
-   "title": "The lake, the islands & Eaton Centre",
+   "title": "Islands, ROM & Eaton Centre",
    "region": "to",
    "items": [
     {
@@ -576,7 +592,7 @@
      "t": "13:30",
      "name": "Lunch at Pai",
      "q": "Pai Northern Thai Kitchen 18 Duncan St",
-     "note": "Pad thai (your friend loved it). No rush today: take your time.",
+     "note": "Pad thai (your friend loved it).",
      "tags": [
       "food"
      ],
@@ -586,22 +602,25 @@
      "gab": 5
     },
     {
-     "id": "e10",
+     "id": "c7",
      "t": "14:45",
-     "name": "Union Station & the PATH",
-     "q": "Union Station Toronto",
-     "lat": 43.6453,
-     "lng": -79.3806,
-     "note": "Free time: Union's Great Hall and the PATH underground city. Plan B: if Monday was cloudy, go up the CN Tower now (sunset ~4:40 pm).",
+     "name": "ROM – Royal Ontario Museum",
+     "q": "Royal Ontario Museum",
+     "note": "Open 10–5:30 (closed Mondays). From Pai: Line 1 St Andrew → Museum (~12 min). ~2h: Greece, China, dinosaurs. Butter tart in the café.",
      "tags": [],
-     "fact": "The PATH is about 30 km of underground walkways linking downtown buildings, handy on cold days."
+     "lat": 43.6677,
+     "lng": -79.3948,
+     "about": "Canada's biggest museum of world culture and natural history, with dinosaurs, mummies and the Crystal.",
+     "fact": "The jagged glass 'Crystal' entrance by Daniel Libeskind opened in 2007.",
+     "img": "rom",
+     "gab": 4
     },
     {
      "id": "e8",
-     "t": "17:30",
+     "t": "17:15",
      "name": "Eaton Centre shopping",
      "q": "CF Toronto Eaton Centre",
-     "note": "Winners, Dollarama and Victoria's Secret (coupon RCC1251014FUEUVC5HL: CA$25 off CA$75+, Dec 2–11).",
+     "note": "Line 1 Museum → TMU (ex-Dundas), ~8 min. Winners, Dollarama and Victoria's Secret (coupon RCC1251014FUEUVC5HL: CA$25 off CA$75+, Dec 2–11).",
      "tags": [
       "shopping",
       "xmas"
@@ -611,7 +630,7 @@
     },
     {
      "id": "i11",
-     "t": "19:00",
+     "t": "19:15",
      "name": "IKEA Downtown (candles)",
      "q": "IKEA Toronto Downtown 382 Yonge St",
      "note": "5-min walk north of the Eaton Centre (382 Yonge St, at Gerrard). Candles for CA$1–4. Open until 9 pm.",
@@ -625,10 +644,10 @@
     },
     {
      "id": "e9",
-     "t": "20:00",
+     "t": "20:30",
      "name": "37 Cecil St",
      "q": "37 Cecil St Toronto",
-     "note": "Pick up your bags first.",
+     "note": "Pick up your bags at Union first (~10 min from the Eaton Centre).",
      "tags": [],
      "lat": 43.6573,
      "lng": -79.3966
@@ -640,7 +659,7 @@
    "id": "d6",
    "tab": "Fri 4",
    "date": "Friday, Dec 4",
-   "title": "TCC, Casa Loma & outlet",
+   "title": "TCC, outlet & celebration",
    "region": "to",
    "items": [
     {
@@ -687,44 +706,14 @@
      "tags": [
       "food"
      ],
-     "note": "Chinatown/Kensington are 5 min away. Keep it quick: leave for Casa Loma by 12:45."
-    },
-    {
-     "id": "b2",
-     "t": "13:15",
-     "name": "Casa Loma (Christmas at the Castle)",
-     "q": "Casa Loma Toronto",
-     "note": "Ticket: 'Christmas At The Castle', Fri Dec 4 (valid 9:30 am–5 pm) on TicketWeb. ~2h. Getting there: 510 streetcar north to Spadina station → Line 1 one stop to Dupont → 10 min walk up (via the Baldwin Steps).",
-     "tags": [
-      "xmas"
-     ],
-     "lat": 43.678,
-     "lng": -79.4094,
-     "about": "A real Gothic Revival castle on a hill, with grand halls, a library, a conservatory, towers you can climb and a tunnel to the stables.",
-     "fact": "Sir Henry Pellatt built it in 1911–1914 for about CA$3.5 million, making it North America's largest private home. He went broke and lost it in 1923.",
-     "img": "casa-loma",
-     "gab": 5
-    },
-    {
-     "id": "b3",
-     "t": "15:15",
-     "name": "Baldwin Steps",
-     "q": "Baldwin Steps Toronto",
-     "note": "City view from the top, then walk down to Dupont station.",
-     "tags": [],
-     "lat": 43.6775,
-     "lng": -79.4078,
-     "about": "The 110 steps next to Casa Loma, with a view all the way down to the CN Tower.",
-     "fact": "They date from 1913, the same years as the castle.",
-     "img": "baldwin",
-     "gab": 4
+     "note": "Chinatown/Kensington are 5 min away. Leave for the outlet ~12:45."
     },
     {
      "id": "b4",
-     "t": "15:45",
+     "t": "12:45",
      "name": "Vaughan Mills (outlet)",
      "q": "Vaughan Mills",
-     "note": "Dupont → Line 1 to Vaughan Metropolitan Centre (~35 min) + YRT bus 20 (included in the fare, ~15 min). Shop ~17:00–20:00 (open until 9 pm). Tommy: extra 15% with your email.",
+     "note": "510 streetcar to Spadina station → Line 1 to Vaughan Metropolitan Centre + YRT bus 20 (included). Arrive ~13:45, shop until 9 pm. Tommy: extra 15% with your email.",
      "tags": [
       "shopping"
      ],
@@ -874,6 +863,17 @@
   }
  ],
  "ideas": [
+  {
+   "id": "e10",
+   "t": "",
+   "name": "Union Station & the PATH",
+   "q": "Union Station Toronto",
+   "lat": 43.6453,
+   "lng": -79.3806,
+   "note": "Union's Great Hall and the PATH underground city. Walk through when you pick up your bags.",
+   "tags": [],
+   "fact": "The PATH is about 30 km of underground walkways linking downtown buildings, handy on cold days."
+  },
   {
    "id": "i1",
    "t": "",
