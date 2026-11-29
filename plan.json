@@ -1,5 +1,5 @@
 {
- "version": "2026-11-29b",
+ "version": "2026-11-29c",
  "days": [
   {
    "id": "d1",
@@ -640,7 +640,7 @@
    "id": "d6",
    "tab": "Fri 4",
    "date": "Friday, Dec 4",
-   "title": "Casa Loma, TCC day & celebration",
+   "title": "TCC, Casa Loma & outlet",
    "region": "to",
    "items": [
     {
@@ -648,7 +648,7 @@
      "t": "8:30",
      "name": "Café Belém",
      "q": "Cafe Belem 546 College St Toronto",
-     "note": "Pastel de nata (your boss's tip), 5 min from Cecil.",
+     "note": "Pastel de nata (your boss's tip). ~15 min walk from Cecil. Back home by 9:15.",
      "tags": [
       "food"
      ],
@@ -656,11 +656,45 @@
      "lng": -79.4122
     },
     {
+     "id": "t1",
+     "t": "9:15",
+     "name": "Prep at Cecil St",
+     "q": "37 Cecil St Toronto",
+     "note": "Test the Wi-Fi and keep the phone hotspot ready.",
+     "tags": [],
+     "lat": 43.6573,
+     "lng": -79.3966
+    },
+    {
+     "id": "t2",
+     "t": "10:00–12:00",
+     "name": "TCC presentation (11 am)",
+     "q": "37 Cecil St Toronto",
+     "note": "Blocked 10–12. Good luck!",
+     "tags": [
+      "work"
+     ],
+     "lat": 43.6573,
+     "lng": -79.3966
+    },
+    {
+     "id": "t3",
+     "t": "12:15",
+     "name": "Quick lunch near Cecil",
+     "q": "Chinatown Spadina Ave Toronto",
+     "lat": 43.6534,
+     "lng": -79.3985,
+     "tags": [
+      "food"
+     ],
+     "note": "Chinatown/Kensington are 5 min away. Keep it quick: leave for Casa Loma by 12:45."
+    },
+    {
      "id": "b2",
-     "t": "9:30",
+     "t": "13:15",
      "name": "Casa Loma (Christmas at the Castle)",
      "q": "Casa Loma Toronto",
-     "note": "Buy tickets online ahead. Today is the first day of the Christmas decor, so check the price for the Christmas version.",
+     "note": "Ticket: 'Christmas At The Castle', Fri Dec 4 (valid 9:30 am–5 pm) on TicketWeb. ~2h. Getting there: 510 streetcar north to Spadina station → Line 1 one stop to Dupont → 10 min walk up (via the Baldwin Steps).",
      "tags": [
       "xmas"
      ],
@@ -673,10 +707,10 @@
     },
     {
      "id": "b3",
-     "t": "11:15",
+     "t": "15:15",
      "name": "Baldwin Steps",
      "q": "Baldwin Steps Toronto",
-     "note": "City view, then head home.",
+     "note": "City view from the top, then walk down to Dupont station.",
      "tags": [],
      "lat": 43.6775,
      "lng": -79.4078,
@@ -686,33 +720,11 @@
      "gab": 4
     },
     {
-     "id": "t1",
-     "t": "12:00",
-     "name": "Lunch & prep at Cecil St",
-     "q": "37 Cecil St Toronto",
-     "note": "Quiet time. Test the Wi-Fi and keep phone hotspot ready.",
-     "tags": [],
-     "lat": 43.6573,
-     "lng": -79.3966
-    },
-    {
-     "id": "t2",
-     "t": "Afternoon",
-     "name": "TCC presentation",
-     "q": "37 Cecil St Toronto",
-     "note": "Toronto is 2 h behind Brasília (4 pm in Brazil = 2 pm here). Good luck!",
-     "tags": [
-      "work"
-     ],
-     "lat": 43.6573,
-     "lng": -79.3966
-    },
-    {
      "id": "b4",
-     "t": "17:30",
-     "name": "Vaughan Mills (optional)",
+     "t": "15:45",
+     "name": "Vaughan Mills (outlet)",
      "q": "Vaughan Mills",
-     "note": "Only if you have energy: Line 1 to Vaughan Metropolitan Centre + bus 20, ~1h20. Open until 9 pm. Tommy: extra 15% with your email.",
+     "note": "Dupont → Line 1 to Vaughan Metropolitan Centre (~35 min) + YRT bus 20 (included in the fare, ~15 min). Shop ~17:00–20:00 (open until 9 pm). Tommy: extra 15% with your email.",
      "tags": [
       "shopping"
      ],
@@ -726,10 +738,10 @@
     },
     {
      "id": "b5",
-     "t": "19:30",
+     "t": "21:30",
      "name": "Celebrate in Little Italy",
      "q": "Little Italy College St Toronto",
-     "note": "Evening option: College St between Bathurst and Ossington, ~10 min from Cecil on the 506 streetcar. Tapas at Bar Raval (Michelin Bib Gourmand) or a cocktail at Bar Pompette (walk-in), both right here. Or skate at Nathan Phillips.",
+     "note": "Optional, if you still have energy: late drinks to celebrate. Bar Pompette or Bar Raval (open late), College St, ~10 min from Cecil on the 506 streetcar.",
      "tags": [
       "food"
      ],
