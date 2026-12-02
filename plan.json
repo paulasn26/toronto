@@ -1,5 +1,5 @@
 {
- "version": "2026-12-02a",
+ "version": "2026-12-02b",
  "days": [
   {
    "id": "d1",
@@ -598,8 +598,22 @@
      "gab": 5
     },
     {
+     "id": "i11",
+     "t": "19:30",
+     "name": "IKEA Downtown (candles)",
+     "q": "IKEA Toronto Downtown 382 Yonge St",
+     "note": "Optional, if there's time after the Distillery: Uber or 504 streetcar + Line 1 to College (~25 min). 382 Yonge St, open until 9 pm. Eaton Centre is 5 min south.",
+     "tags": [
+      "shopping"
+     ],
+     "lat": 43.6585,
+     "lng": -79.3818,
+     "img": "ikea",
+     "gab": 5
+    },
+    {
      "id": "e9",
-     "t": "20:00",
+     "t": "21:00",
      "name": "37 Cecil St",
      "q": "37 Cecil St Toronto",
      "note": "Home. 504 King streetcar west + 510 north, or Uber (~15 min).",
@@ -718,7 +732,7 @@
    "id": "d7",
    "tab": "Sat 5",
    "date": "Saturday, Dec 5",
-   "title": "Market, ROM & shopping → flight home",
+   "title": "Market, walking tour & ROM → flight home",
    "region": "to",
    "items": [
     {
@@ -736,7 +750,7 @@
      "t": "8:30",
      "name": "St. Lawrence Market",
      "q": "St. Lawrence Market",
-     "note": "Indoor market. Peameal bacon sandwich, maple syrup (checked bag!).",
+     "note": "Indoor market. Peameal bacon sandwich (eat it here, lunch will be late), maple syrup (checked bag!).",
      "tags": [
       "food",
       "xmas"
@@ -749,11 +763,23 @@
      "gab": 5
     },
     {
-     "id": "c7",
+     "id": "g3",
      "t": "10:00",
+     "name": "Free walking tour",
+     "q": "Berczy Park Toronto",
+     "note": "~3 h, tip CA$10–20. Toonie Tours starts at Berczy Park, 3 min from the market. Book ahead. Bring an umbrella.",
+     "tags": [],
+     "lat": 43.6481,
+     "lng": -79.3751,
+     "about": "A pay-what-you-want tour through Old Town, the Financial District, Old City Hall and the PATH underground city.",
+     "fact": "Berczy Park's fountain has 27 dog statues all staring at a golden bone, plus one cat ignoring them."
+    },
+    {
+     "id": "c7",
+     "t": "13:30",
      "name": "ROM – Royal Ontario Museum",
      "q": "Royal Ontario Museum",
-     "note": "Rainy-day plan. Opens 10 am. From St. Lawrence: walk to King station → Line 1 to Museum (~15 min). ~2h30: Greece, China, dinosaurs. Butter tart in the café.",
+     "note": "From the tour: King station → Line 1 to Museum (~15 min). Quick bite in the café. ~2h30 (open until 5:30).",
      "tags": [],
      "lat": 43.6677,
      "lng": -79.3948,
@@ -763,38 +789,11 @@
      "gab": 4
     },
     {
-     "id": "e8",
-     "t": "12:45",
-     "name": "Eaton Centre shopping",
-     "q": "CF Toronto Eaton Centre",
-     "note": "Line 1 Museum → TMU (ex-Dundas), ~8 min. Lunch in the food court (Koryo/Urban Eatery). Winners, Dollarama, Victoria's Secret (coupon RCC1251014FUEUVC5HL: CA$25 off CA$75+).",
-     "tags": [
-      "shopping",
-      "xmas"
-     ],
-     "lat": 43.6544,
-     "lng": -79.3807
-    },
-    {
-     "id": "i11",
-     "t": "15:00",
-     "name": "IKEA Downtown (candles)",
-     "q": "IKEA Toronto Downtown 382 Yonge St",
-     "note": "5-min walk north of the Eaton Centre (382 Yonge St). Candles for CA$1–4.",
-     "tags": [
-      "shopping"
-     ],
-     "lat": 43.6585,
-     "lng": -79.3818,
-     "img": "ikea",
-     "gab": 5
-    },
-    {
      "id": "g8",
-     "t": "16:30",
+     "t": "16:15",
      "name": "Union (grab bags)",
      "q": "Union Station Toronto",
-     "note": "Line 1 College → Union (~6 min). Grab your bags.",
+     "note": "Line 1 Museum → Union (~15 min). Grab your bags.",
      "tags": [],
      "lat": 43.6453,
      "lng": -79.3806
@@ -814,6 +813,19 @@
  ],
  "ideas": [
   {
+   "id": "e8",
+   "t": "",
+   "name": "Eaton Centre shopping",
+   "q": "CF Toronto Eaton Centre",
+   "note": "Optional extra: next to IKEA (Line 1 TMU). Coupon RCC1251014FUEUVC5HL: CA$25 off CA$75+ at Victoria's Secret.",
+   "tags": [
+    "shopping",
+    "xmas"
+   ],
+   "lat": 43.6544,
+   "lng": -79.3807
+  },
+  {
    "id": "g4",
    "t": "",
    "name": "St. James Cathedral",
@@ -824,18 +836,6 @@
    "lng": -79.3731,
    "fact": "The congregation dates from 1797. The current church (1853) has the tallest spire in Canada.",
    "img": "stjames"
-  },
-  {
-   "id": "g3",
-   "t": "",
-   "name": "Free walking tour",
-   "q": "Berczy Park Toronto",
-   "note": "Dropped (rain forecast). Toonie Tours, Berczy Park, tip-based.",
-   "tags": [],
-   "lat": 43.6481,
-   "lng": -79.3751,
-   "about": "A pay-what-you-want tour through Old Town, the Financial District, Old City Hall and the PATH underground city.",
-   "fact": "Berczy Park's fountain has 27 dog statues all staring at a golden bone, plus one cat ignoring them."
   },
   {
    "id": "f5",
