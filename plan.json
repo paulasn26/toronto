@@ -1,5 +1,5 @@
 {
- "version": "2026-11-29j",
+ "version": "2026-12-02a",
  "days": [
   {
    "id": "d1",
@@ -493,7 +493,7 @@
    "id": "d5",
    "tab": "Thu 3",
    "date": "Thursday, Dec 3",
-   "title": "Islands, ROM & Eaton Centre",
+   "title": "Islands, Harbourfront, sunset & Distillery",
    "region": "to",
    "items": [
     {
@@ -501,7 +501,7 @@
      "t": "10:30",
      "name": "Union Station",
      "q": "Union Station Toronto",
-     "note": "UP Express from the airport. Leave bags at a luggage storage.",
+     "note": "From Cecil: 510 streetcar south to Union (~15 min). Walk 10 min to the ferry terminal.",
      "tags": [],
      "lat": 43.6453,
      "lng": -79.3806,
@@ -548,7 +548,7 @@
      "t": "13:30",
      "name": "Lunch at Pai",
      "q": "Pai Northern Thai Kitchen 18 Duncan St",
-     "note": "Pad thai (your friend loved it).",
+     "note": "Pad thai (your friend loved it). 18 Duncan St.",
      "tags": [
       "food"
      ],
@@ -558,52 +558,51 @@
      "gab": 5
     },
     {
-     "id": "c7",
-     "t": "14:45",
-     "name": "ROM – Royal Ontario Museum",
-     "q": "Royal Ontario Museum",
-     "note": "Open 10–5:30 (closed Mondays). From Pai: Line 1 St Andrew → Museum (~12 min). ~2h: Greece, China, dinosaurs. Butter tart in the café.",
+     "id": "g6",
+     "t": "15:00",
+     "name": "Biidaasige Park",
+     "q": "Biidaasige Park Toronto",
+     "note": "New park at the mouth of the Don River. ~15 min by Uber from Pai, or the 504 streetcar east.",
      "tags": [],
-     "lat": 43.6677,
-     "lng": -79.3948,
-     "about": "Canada's biggest museum of world culture and natural history, with dinosaurs, mummies and the Crystal.",
-     "fact": "The jagged glass 'Crystal' entrance by Daniel Libeskind opened in 2007.",
-     "img": "rom",
-     "gab": 4
+     "lat": 43.642,
+     "lng": -79.354,
+     "about": "Toronto's newest big park, on a brand-new island made by rerouting the Don River, with lookouts over the skyline.",
+     "fact": "Biidaasige means 'sunlight shining toward us' in Anishinaabemowin. It opened in 2025."
     },
     {
-     "id": "e8",
+     "id": "g7",
+     "t": "16:00",
+     "name": "Polson Pier – skyline",
+     "q": "Polson Pier Toronto",
+     "note": "Your boss's 'Skyline Viewpoint'. Sunset ~4:40 pm (clear sky forecast today!).",
+     "tags": [],
+     "lat": 43.6394,
+     "lng": -79.3561,
+     "about": "A quiet pier in the Port Lands with a wide, open view of the whole skyline across the water."
+    },
+    {
+     "id": "g5",
      "t": "17:15",
-     "name": "Eaton Centre shopping",
-     "q": "CF Toronto Eaton Centre",
-     "note": "Line 1 Museum → TMU (ex-Dundas), ~8 min. Winners, Dollarama and Victoria's Secret (coupon RCC1251014FUEUVC5HL: CA$25 off CA$75+, Dec 2–11).",
+     "name": "Distillery Winter Village",
+     "q": "Distillery Historic District",
+     "note": "~15 min walk/Uber from Polson Pier. Best after dark: the Winter Village is all lit up. Free; try the poutine. Dinner here, then 504 streetcar back.",
      "tags": [
-      "shopping",
-      "xmas"
+      "xmas",
+      "food"
      ],
-     "lat": 43.6544,
-     "lng": -79.3807
-    },
-    {
-     "id": "i11",
-     "t": "19:15",
-     "name": "IKEA Downtown (candles)",
-     "q": "IKEA Toronto Downtown 382 Yonge St",
-     "note": "5-min walk north of the Eaton Centre (382 Yonge St). Candles for CA$1–4. Open until 9 pm. If you did IKEA on Monday (bad weather), go up the CN Tower here instead: night view, open until ~10 pm.",
-     "tags": [
-      "shopping"
-     ],
-     "lat": 43.6585,
-     "lng": -79.3818,
-     "img": "ikea",
+     "lat": 43.6503,
+     "lng": -79.3596,
+     "about": "Cobblestone lanes and red-brick warehouses turned into a European-style Christmas market with a giant tree.",
+     "fact": "Gooderham & Worts was once the world's largest distillery. It's North America's best-preserved collection of Victorian industrial buildings.",
+     "img": "distillery",
      "gab": 5
     },
     {
      "id": "e9",
-     "t": "20:30",
+     "t": "20:00",
      "name": "37 Cecil St",
      "q": "37 Cecil St Toronto",
-     "note": "Pick up your bags at Union first (~10 min from the Eaton Centre).",
+     "note": "Home. 504 King streetcar west + 510 north, or Uber (~15 min).",
      "tags": [],
      "lat": 43.6573,
      "lng": -79.3966
@@ -719,7 +718,7 @@
    "id": "d7",
    "tab": "Sat 5",
    "date": "Saturday, Dec 5",
-   "title": "Market, Distillery, Polson Pier → flight home",
+   "title": "Market, ROM & shopping → flight home",
    "region": "to",
    "items": [
     {
@@ -727,7 +726,7 @@
      "t": "8:00",
      "name": "Check out of Cecil St",
      "q": "37 Cecil St Toronto",
-     "note": "Store bags near Union.",
+     "note": "Store bags at Union (luggage storage), then walk to the market (~10 min).",
      "tags": [],
      "lat": 43.6573,
      "lng": -79.3966
@@ -737,7 +736,7 @@
      "t": "8:30",
      "name": "St. Lawrence Market",
      "q": "St. Lawrence Market",
-     "note": "Peameal bacon sandwich, Winter Market, maple syrup (checked bag!).",
+     "note": "Indoor market. Peameal bacon sandwich, maple syrup (checked bag!).",
      "tags": [
       "food",
       "xmas"
@@ -750,85 +749,62 @@
      "gab": 5
     },
     {
-     "id": "g3",
+     "id": "c7",
      "t": "10:00",
-     "name": "Free walking tour",
-     "q": "Berczy Park Toronto",
-     "note": "Optional, ~3 h, tip CA$10–20. Toonie Tours starts at Berczy Park. Book ahead.",
+     "name": "ROM – Royal Ontario Museum",
+     "q": "Royal Ontario Museum",
+     "note": "Rainy-day plan. Opens 10 am. From St. Lawrence: walk to King station → Line 1 to Museum (~15 min). ~2h30: Greece, China, dinosaurs. Butter tart in the café.",
      "tags": [],
-     "lat": 43.6481,
-     "lng": -79.3751,
-     "about": "A pay-what-you-want tour through Old Town, the Financial District, Old City Hall and the PATH underground city.",
-     "fact": "Berczy Park's fountain has 27 dog statues all staring at a golden bone, plus one cat ignoring them."
+     "lat": 43.6677,
+     "lng": -79.3948,
+     "about": "Canada's biggest museum of world culture and natural history, with dinosaurs, mummies and the Crystal.",
+     "fact": "The jagged glass 'Crystal' entrance by Daniel Libeskind opened in 2007.",
+     "img": "rom",
+     "gab": 4
     },
     {
-     "id": "g4",
-     "t": "13:00",
-     "name": "St. James Cathedral",
-     "q": "St. James Cathedral Toronto",
-     "note": "",
-     "tags": [],
-     "lat": 43.6505,
-     "lng": -79.3731,
-     "fact": "The congregation dates from 1797. The current church (1853) has the tallest spire in Canada.",
-     "img": "stjames"
-    },
-    {
-     "id": "g5",
-     "t": "13:30",
-     "name": "Distillery Winter Village",
-     "q": "Distillery Historic District",
-     "note": "Free during the day. Try the poutine!",
+     "id": "e8",
+     "t": "12:45",
+     "name": "Eaton Centre shopping",
+     "q": "CF Toronto Eaton Centre",
+     "note": "Line 1 Museum → TMU (ex-Dundas), ~8 min. Lunch in the food court (Koryo/Urban Eatery). Winners, Dollarama, Victoria's Secret (coupon RCC1251014FUEUVC5HL: CA$25 off CA$75+).",
      "tags": [
-      "xmas",
-      "food"
+      "shopping",
+      "xmas"
      ],
-     "lat": 43.6503,
-     "lng": -79.3596,
-     "about": "Cobblestone lanes and red-brick warehouses turned into a European-style Christmas market with a giant tree.",
-     "fact": "Gooderham & Worts was once the world's largest distillery. It's North America's best-preserved collection of Victorian industrial buildings.",
-     "img": "distillery",
+     "lat": 43.6544,
+     "lng": -79.3807
+    },
+    {
+     "id": "i11",
+     "t": "15:00",
+     "name": "IKEA Downtown (candles)",
+     "q": "IKEA Toronto Downtown 382 Yonge St",
+     "note": "5-min walk north of the Eaton Centre (382 Yonge St). Candles for CA$1–4.",
+     "tags": [
+      "shopping"
+     ],
+     "lat": 43.6585,
+     "lng": -79.3818,
+     "img": "ikea",
      "gab": 5
     },
     {
-     "id": "g6",
-     "t": "15:00",
-     "name": "Biidaasige Park",
-     "q": "Biidaasige Park Toronto",
-     "note": "New park at the mouth of the Don River.",
-     "tags": [],
-     "lat": 43.642,
-     "lng": -79.354,
-     "about": "Toronto's newest big park, on a brand-new island made by rerouting the Don River, with lookouts over the skyline.",
-     "fact": "Biidaasige means 'sunlight shining toward us' in Anishinaabemowin. It opened in 2025."
-    },
-    {
-     "id": "g7",
-     "t": "16:00",
-     "name": "Polson Pier – skyline",
-     "q": "Polson Pier Toronto",
-     "note": "Your boss's 'Skyline Viewpoint'. Sunset around 4:40 pm.",
-     "tags": [],
-     "lat": 43.6394,
-     "lng": -79.3561,
-     "about": "A quiet pier in the Port Lands with a wide, open view of the whole skyline across the water."
-    },
-    {
      "id": "g8",
-     "t": "17:00",
+     "t": "16:30",
      "name": "Union (grab bags)",
      "q": "Union Station Toronto",
-     "note": "Uber or the 504 streetcar.",
+     "note": "Line 1 College → Union (~6 min). Grab your bags.",
      "tags": [],
      "lat": 43.6453,
      "lng": -79.3806
     },
     {
      "id": "g9",
-     "t": "18:00",
+     "t": "17:30",
      "name": "UP Express → Pearson",
      "q": "Toronto Pearson Airport",
-     "note": "Flight at 10:30 pm. Be there 3 h early.",
+     "note": "UP Express, 25 min. Flight at 10:30 pm: be at the airport ~3 h early.",
      "tags": [],
      "nomap": true
     }
@@ -837,6 +813,30 @@
   }
  ],
  "ideas": [
+  {
+   "id": "g4",
+   "t": "",
+   "name": "St. James Cathedral",
+   "q": "St. James Cathedral Toronto",
+   "note": "",
+   "tags": [],
+   "lat": 43.6505,
+   "lng": -79.3731,
+   "fact": "The congregation dates from 1797. The current church (1853) has the tallest spire in Canada.",
+   "img": "stjames"
+  },
+  {
+   "id": "g3",
+   "t": "",
+   "name": "Free walking tour",
+   "q": "Berczy Park Toronto",
+   "note": "Dropped (rain forecast). Toonie Tours, Berczy Park, tip-based.",
+   "tags": [],
+   "lat": 43.6481,
+   "lng": -79.3751,
+   "about": "A pay-what-you-want tour through Old Town, the Financial District, Old City Hall and the PATH underground city.",
+   "fact": "Berczy Park's fountain has 27 dog statues all staring at a golden bone, plus one cat ignoring them."
+  },
   {
    "id": "f5",
    "t": "",
