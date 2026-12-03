@@ -1,5 +1,5 @@
 {
- "version": "2026-12-02b",
+ "version": "2026-12-03a",
  "days": [
   {
    "id": "d1",
@@ -497,11 +497,22 @@
    "region": "to",
    "items": [
     {
+     "id": "e0",
+     "t": "9:30",
+     "name": "Check out of the Hilton",
+     "q": "Toronto Pearson Terminal 1 UP Express",
+     "lat": 43.6813,
+     "lng": -79.6119,
+     "tags": [],
+     "nomap": true,
+     "note": "Hotel shuttle to Pearson Terminal 1 (ask the front desk for times), then UP Express to Union (25 min, CA$9.25 tapping your card). If Cecil St lets you drop bags early, Uber straight there instead (~30 min) and take the 510 streetcar to Union."
+    },
+    {
      "id": "e1",
      "t": "10:30",
      "name": "Union Station",
      "q": "Union Station Toronto",
-     "note": "From Cecil: 510 streetcar south to Union (~15 min). Walk 10 min to the ferry terminal.",
+     "note": "Leave your bags at a luggage storage near Union (Bounce or Radical Storage, book in the app). Then walk 10 min to the ferry terminal.",
      "tags": [],
      "lat": 43.6453,
      "lng": -79.3806,
@@ -616,7 +627,7 @@
      "t": "21:00",
      "name": "37 Cecil St",
      "q": "37 Cecil St Toronto",
-     "note": "Home. 504 King streetcar west + 510 north, or Uber (~15 min).",
+     "note": "Pick up your bags at Union first, then 510 streetcar north (~15 min) or Uber.",
      "tags": [],
      "lat": 43.6573,
      "lng": -79.3966
